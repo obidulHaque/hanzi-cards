@@ -60,26 +60,44 @@ header {
 .track { margin: 0 20px; background: #e4e5d9; border-radius: 4px; overflow: hidden; }
 #progress { height: 100%; width: 100%; transform-origin: left; background: #6d8973; }
 main { overflow: auto; overscroll-behavior: contain; }
-
-/* A narrow visible thumb sits inside a wider draggable area. */
-:is(main, #card-list)::-webkit-scrollbar {
-  width: 9px;
-  height: 9px;
+main, #card-list, #card-empty, .scroll-rail { grid-area: 3 / 1; }
+.scroll-controlled { scrollbar-width: none; }
+.scroll-controlled::-webkit-scrollbar { display: none; }
+#card-list.scroll-controlled { padding-inline-end: 13px; }
+.scroll-rail {
+  position: relative;
+  z-index: 1;
+  justify-self: end;
+  align-self: stretch;
+  width: 13px;
+  margin-block: 2px;
 }
-:is(main, #card-list)::-webkit-scrollbar-track,
-:is(main, #card-list)::-webkit-scrollbar-corner {
+.scroll-rail input {
+  position: absolute;
+  top: 0;
+  left: 100%;
+  margin: 0;
+  padding: 0;
+  height: 13px;
+  border: 0;
+  appearance: none;
+  -webkit-appearance: none;
   background: transparent;
+  transform: rotate(90deg);
+  transform-origin: top left;
+  touch-action: none;
+  cursor: pointer;
 }
-:is(main, #card-list)::-webkit-scrollbar-thumb {
-  min-height: 24px;
-  border: 3px solid transparent;
-  border-radius: 10px;
-  background: #819286 padding-box;
+.scroll-rail input::-webkit-slider-runnable-track { height: 13px; background: transparent; }
+.scroll-rail input::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 28px;
+  height: 5px;
+  margin-top: 4px;
+  border-radius: 3px;
+  background: #819286;
 }
-:is(main, #card-list)::-webkit-scrollbar-thumb:hover {
-  border-width: 2px;
-  background-color: #506b5c;
-}
+.scroll-rail input:is(:hover, :focus-visible)::-webkit-slider-thumb { background: #506b5c; }
 
 article {
   min-height: 100%;

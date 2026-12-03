@@ -25,6 +25,7 @@ Open this folder in your code editor. To preview a change to the cards or interf
 | --- | --- |
 | Chinese words, pinyin, Bengali meanings, example sentences | [web/cards.js](web/cards.js) |
 | Colors, fonts, spacing, compact and full-screen layouts | [web/style.css](web/style.css) |
+| Scrollbar appearance and dragging | [web/style.css](web/style.css) and [web/scrollbar.js](web/scrollbar.js) |
 | Button text and the structure of the card | [web/index.html](web/index.html) |
 | Next, previous, keyboard navigation, and card display | [web/cards-ui.js](web/cards-ui.js) |
 | Sidebar, search, and HSK filters | [web/sidebar.js](web/sidebar.js) |

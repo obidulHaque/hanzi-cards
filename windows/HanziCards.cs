@@ -21,8 +21,8 @@ using Rectangle = System.Drawing.Rectangle;
 [assembly: AssemblyTitle("Hanzi Cards")]
 [assembly: AssemblyProduct("Hanzi Cards")]
 [assembly: AssemblyDescription("Chinese flashcards with pinyin and Bengali examples")]
-[assembly: AssemblyVersion("1.2.1.0")]
-[assembly: AssemblyFileVersion("1.2.1.0")]
+[assembly: AssemblyVersion("1.2.2.0")]
+[assembly: AssemblyFileVersion("1.2.2.0")]
 
 internal sealed class HanziCards
 {

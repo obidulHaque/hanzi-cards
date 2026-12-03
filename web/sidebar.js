@@ -140,7 +140,9 @@ sidebar.addEventListener("keydown", event => {
   const fromList = event.target === list;
   if (event.key === "Tab") {
     const first = byId("close-sidebar");
-    const last = list.hidden ? filterButtons[filterButtons.length - 1] : list;
+    const scrollControl = byId("list-scroll");
+    const last = !scrollControl.parentElement.hidden ? scrollControl
+      : list.hidden ? filterButtons[filterButtons.length - 1] : list;
     if (event.shiftKey && event.target === first) { event.preventDefault(); last.focus(); }
     if (!event.shiftKey && event.target === last) { event.preventDefault(); first.focus(); }
     return;
