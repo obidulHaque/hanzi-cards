@@ -1,0 +1,19 @@
+Hanzi Cards for Windows 10 and Windows 11
+
+1. Right-click the ZIP file and choose Extract All.
+2. Open the extracted Hanzi Cards folder and double-click Hanzi Cards.exe.
+3. To keep it handy, right-click the running app's taskbar icon and choose Pin to taskbar.
+
+Keep the EXE, web folder, runtimes folder and DLL files together. The app uses the current Windows account for saved progress and window position.
+
+Select তালিকা to browse or search the 1,000 cards. Click a word to jump to it. Use the arrow buttons or the left/right arrow keys to move one card at a time.
+
+Drag the green title bar to move the floating window. The red control closes, yellow minimizes and green enters or leaves full screen. Escape closes the sidebar first. In full screen, Escape returns to the floating window.
+
+The deck works offline. Windows requires .NET Framework 4.8 or later and Microsoft Edge WebView2 Runtime (Evergreen). If either component is missing, install it from Microsoft, then reopen the app.
+
+WebView2 Runtime
+https://developer.microsoft.com/microsoft-edge/webview2/#download
+
+.NET Framework 4.8 Runtime
+https://dotnet.microsoft.com/download/dotnet-framework/net48

@@ -1,0 +1,10 @@
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+/build/
+/windows/bin/
+/windows/obj/
+.vs/
+*.user
+*.suo

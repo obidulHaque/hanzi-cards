@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>চীনা শব্দকার্ড</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="cards.js"></script>
+  <script defer src="cards-ui.js"></script>
+  <script defer src="sidebar.js"></script>
+</head>
+<body>
+  <header>
+    <div class="deck-tools">
+      <button id="open-sidebar" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="card-sidebar" title="কার্ডের তালিকা খুলুন"><span class="cards-icon" aria-hidden="true"></span>তালিকা</button>
+      <span class="deck-name" id="level" lang="en"></span>
+    </div>
+    <div class="counter"><span>কার্ড</span> <b id="current"></b><span aria-hidden="true"> / </span><span id="total"></span></div>
+  </header>
+  <div class="track" aria-hidden="true"><div id="progress"></div></div>
+  <main aria-label="বর্তমান শব্দকার্ড" tabindex="0">
+    <article>
+      <section class="entry" aria-labelledby="word">
+        <div class="word-line">
+          <h1 id="word" lang="zh-CN"></h1><sup id="sense" hidden></sup>
+        </div>
+        <div id="pinyin" class="pinyin" lang="zh-Latn"></div>
+        <div id="meaning"></div>
+        <p id="context" lang="zh-CN" hidden></p>
+      </section>
+      <section class="example" aria-labelledby="example-label">
+        <h2 id="example-label">উদাহরণ</h2>
+        <p id="example-zh" lang="zh-CN"></p>
+        <p id="example-pinyin" lang="zh-Latn"></p>
+        <p id="example-bn"></p>
+      </section>
+    </article>
+  </main>
+  <nav aria-label="কার্ড বদলান">
+    <button id="previous" type="button" aria-keyshortcuts="ArrowLeft" title="আগের কার্ড (←)"><span class="arrow back" aria-hidden="true"></span>আগের</button>
+    <button id="next" type="button" aria-keyshortcuts="ArrowRight" title="পরের কার্ড (→)">পরের<span class="arrow" aria-hidden="true"></span></button>
+  </nav>
+  <div id="announcement" role="status" class="visually-hidden"></div>
+  <div id="card-sidebar" role="dialog" aria-modal="true" aria-labelledby="sidebar-title" hidden>
+    <div class="sidebar-panel">
+      <div class="sidebar-tools">
+        <div class="sidebar-heading">
+          <h2 id="sidebar-title">কার্ডের তালিকা</h2>
+          <button id="close-sidebar" type="button" aria-label="তালিকা বন্ধ করুন" title="তালিকা বন্ধ করুন (Esc)"><span aria-hidden="true">×</span></button>
+        </div>
+        <div class="search-field">
+          <span class="search-icon" aria-hidden="true"></span>
+          <input id="card-search" type="search" autocomplete="off" spellcheck="false" aria-label="শব্দ, পিনইন, বাংলা অর্থ বা কার্ড নম্বর দিয়ে খুঁজুন" aria-controls="card-list" placeholder="শব্দ, পিনইন, অর্থ বা নম্বর">
+        </div>
+        <div id="level-filters" role="group" aria-label="HSK স্তর">
+          <button type="button" data-level="0" aria-pressed="true">সব</button>
+          <button type="button" data-level="1" aria-pressed="false" lang="en">HSK 1</button>
+          <button type="button" data-level="2" aria-pressed="false" lang="en">HSK 2</button>
+          <button type="button" data-level="3" aria-pressed="false" lang="en">HSK 3</button>
+        </div>
+      </div>
+      <div id="result-count" role="status"></div>
+      <div id="card-list" role="listbox" aria-label="কার্ড বেছে নিন" tabindex="0"></div>
+      <p id="card-empty" hidden>কোনো কার্ড পাওয়া যায়নি।</p>
+    </div>
+  </div>
+</body>
+</html>

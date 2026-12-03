@@ -1,0 +1,54 @@
+# Hanzi Cards
+
+A floating Chinese flashcard app for Bengali speakers. Study 1,000 HSK words with pinyin, Bengali meanings, and example sentences. The deck works offline and remembers your last card.
+
+## Download
+
+| Platform | Download | How to open |
+| --- | --- | --- |
+| macOS 12 or later · Intel and Apple Silicon | **[Download for Mac (.zip)](downloads/Hanzi-Cards-Mac.zip?raw=true)** | Unzip, drag **Hanzi Cards.app** into **Applications**, and open it. |
+| Windows 10 or 11 | **[Download for Windows (.zip)](downloads/Hanzi-Cards-Windows.zip?raw=true)** | Choose **Extract All**, open the extracted folder, and double-click **Hanzi Cards.exe**. Keep the folder together. |
+
+Both downloads include the complete deck. The Windows app uses .NET Framework 4.8 or later and Microsoft Edge WebView2 Runtime. The included **Read Me.txt** has the setup links.
+
+## Study
+
+Click **তালিকা** to browse the deck or filter by HSK level. Search by Chinese word, pinyin, Bengali meaning, or card number. Pick a result to jump to that card. Use **←** and **→** to move between cards. Drag the title bar to move the window. The red button closes, yellow minimizes, and green switches between the corner window and full screen.
+
+## Modify the app
+
+Open this folder in your code editor. To preview a change to the cards or interface, open **web/index.html** in a browser and refresh after saving. Build the desktop app to try changes to the native window or saved progress.
+
+| What you want to change | File |
+| --- | --- |
+| Chinese words, pinyin, Bengali meanings, example sentences | [web/cards.js](web/cards.js) |
+| Colors, fonts, spacing, compact and full-screen layouts | [web/style.css](web/style.css) |
+| Button text and the structure of the card | [web/index.html](web/index.html) |
+| Next, previous, keyboard navigation, and card display | [web/cards-ui.js](web/cards-ui.js) |
+| Sidebar, search, and HSK filters | [web/sidebar.js](web/sidebar.js) |
+| Mac window behavior and traffic-light controls | [macos/HanziCards.m](macos/HanziCards.m) and [macos/TitleBar.m](macos/TitleBar.m) |
+| Windows window behavior and traffic-light controls | [windows/HanziCards.cs](windows/HanziCards.cs) and [windows/Window.xaml](windows/Window.xaml) |
+
+For example, to correct a translation, find the card's `id` in `web/cards.js` and edit its `meaning`. Both desktop builds use this file. Keep the card order when editing translations so saved positions still refer to the same words.
+
+## Build from source
+
+Run these commands from the repository root.
+
+**On a Mac**, install Xcode Command Line Tools or Xcode. Quit any open copy of Hanzi Cards, then run:
+
+```sh
+./macos/build.sh
+open "build/macos/Hanzi Cards.app"
+```
+
+**On Windows**, install the .NET 8 SDK or later. The first build restores dependencies from NuGet.
+
+```powershell
+dotnet build windows/HanziCards.csproj -c Release
+& ".\windows\bin\Release\net48\Hanzi Cards.exe"
+```
+
+## Update the downloads
+
+After editing, rebuild the app for each platform you want to distribute. Zip the Mac app bundle or the entire Windows Release output folder, then replace the corresponding ZIP in `downloads/` using its existing filename. Commit and push both the source edits and the updated ZIP. The README download links will point to the new builds.
