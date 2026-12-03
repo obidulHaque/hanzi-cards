@@ -20,8 +20,8 @@ static NSColor *Color(unsigned int rgb) {
 - (void)highlight:(BOOL)flag { [super highlight:flag]; self.needsDisplay = YES; }
 
 - (NSBezierPath *)outline {
-    return [NSBezierPath bezierPathWithOvalInRect:NSMakeRect(NSMidX(self.bounds) - 7.5,
-                                                          NSMidY(self.bounds) - 7.5, 15, 15)];
+    return [NSBezierPath bezierPathWithOvalInRect:NSMakeRect(NSMidX(self.bounds) - 6,
+                                                          NSMidY(self.bounds) - 6, 12, 12)];
 }
 - (NSRect)focusRingMaskBounds { return self.bounds; }
 - (void)drawFocusRingMask { [[self outline] fill]; }
@@ -30,26 +30,30 @@ static NSColor *Color(unsigned int rgb) {
     NSColor *fill = Color(fills[self.kind]);
     if (self.cell.isHighlighted) fill = [fill blendedColorWithFraction:0.17 ofColor:NSColor.blackColor];
     [fill setFill];
-    [[self outline] fill];
-    if (!self.showsMark && !self.cell.isHighlighted) return;
+    NSBezierPath *disc = [self outline];
+    [disc fill];
+    [[NSColor colorWithWhite:0 alpha:0.16] setStroke];
+    disc.lineWidth = 0.65;
+    [disc stroke];
+    if (!self.showsMark && !self.cell.isHighlighted && self.window.firstResponder != self) return;
     [Color(0x3d3524) setStroke];
     [Color(0x204125) setFill];
     NSPoint center = NSMakePoint(NSMidX(self.bounds), NSMidY(self.bounds));
     NSBezierPath *mark = [NSBezierPath bezierPath];
-    mark.lineWidth = 1.25;
+    mark.lineWidth = 1.15;
     mark.lineCapStyle = NSLineCapStyleRound;
     if (self.kind == NSWindowCloseButton) {
-        [mark moveToPoint:NSMakePoint(center.x - 3.5, center.y - 3.5)];
-        [mark lineToPoint:NSMakePoint(center.x + 3.5, center.y + 3.5)];
-        [mark moveToPoint:NSMakePoint(center.x - 3.5, center.y + 3.5)];
-        [mark lineToPoint:NSMakePoint(center.x + 3.5, center.y - 3.5)];
+        [mark moveToPoint:NSMakePoint(center.x - 2.7, center.y - 2.7)];
+        [mark lineToPoint:NSMakePoint(center.x + 2.7, center.y + 2.7)];
+        [mark moveToPoint:NSMakePoint(center.x - 2.7, center.y + 2.7)];
+        [mark lineToPoint:NSMakePoint(center.x + 2.7, center.y - 2.7)];
     } else if (self.kind == NSWindowMiniaturizeButton) {
-        [mark moveToPoint:NSMakePoint(center.x - 4.5, center.y)];
-        [mark lineToPoint:NSMakePoint(center.x + 4.5, center.y)];
+        [mark moveToPoint:NSMakePoint(center.x - 3.3, center.y)];
+        [mark lineToPoint:NSMakePoint(center.x + 3.3, center.y)];
     } else {
         CGFloat x = center.x, y = center.y;
-        CGFloat a = self.fullScreen ? 0.75 : 3.8;
-        CGFloat b = self.fullScreen ? 3.8 : 0.0;
+        CGFloat a = self.fullScreen ? 0.5 : 3.0;
+        CGFloat b = self.fullScreen ? 3.0 : -0.25;
         for (int direction = -1; direction <= 1; direction += 2) {
             [mark moveToPoint:NSMakePoint(x + direction*a, y + direction*a)];
             [mark lineToPoint:NSMakePoint(x + direction*b, y + direction*a)];
@@ -69,20 +73,28 @@ static NSColor *Color(unsigned int rgb) {
 }
 - (instancetype)initWithFrame:(NSRect)frame {
     if ((self = [super initWithFrame:frame])) {
-        self.wantsLayer = YES;
-        self.layer.backgroundColor = Color(0x204f43).CGColor;
         _closeControl = [self controlAt:7 kind:NSWindowCloseButton title:@"বন্ধ করুন" shortcut:@"⌘W" action:@selector(closeCard:)];
         _minimizeControl = [self controlAt:29 kind:NSWindowMiniaturizeButton title:@"মিনিমাইজ করুন" shortcut:@"⌘M" action:@selector(minimizeCard:)];
         _fullScreenControl = [self controlAt:51 kind:NSWindowZoomButton title:@"পূর্ণ পর্দা" shortcut:@"⌃⌘F" action:@selector(toggleCardFullScreen:)];
         _caption = [NSTextField labelWithString:@"চীনা শব্দকার্ড"];
-        _caption.frame = NSMakeRect(77, 8, NSWidth(frame) - 154, 22);
-        _caption.autoresizingMask = NSViewWidthSizable;
-        _caption.textColor = Color(0xfcfaf3);
-        _caption.font = [NSFont systemFontOfSize:13 weight:NSFontWeightSemibold];
+        _caption.translatesAutoresizingMaskIntoConstraints = NO;
+        _caption.textColor = Color(0x36394d);
+        _caption.font = [NSFont systemFontOfSize:13 weight:NSFontWeightMedium];
         _caption.alignment = NSTextAlignmentCenter;
         [self addSubview:_caption];
+        [NSLayoutConstraint activateConstraints:@[
+            [_caption.centerXAnchor constraintEqualToAnchor:self.centerXAnchor],
+            [_caption.centerYAnchor constraintEqualToAnchor:self.centerYAnchor],
+            [_caption.leadingAnchor constraintGreaterThanOrEqualToAnchor:self.leadingAnchor constant:76]
+        ]];
     }
     return self;
+}
+- (void)drawRect:(NSRect)dirtyRect {
+    [Color(0xfbfaf7) setFill];
+    NSRectFill(self.bounds);
+    [Color(0xdad9df) setFill];
+    NSRectFill(NSMakeRect(0, 0, NSWidth(self.bounds), 1 / MAX(1, self.window.backingScaleFactor)));
 }
 - (CardWindowButton *)controlAt:(CGFloat)x kind:(NSWindowButton)kind title:(NSString *)title
                       shortcut:(NSString *)shortcut action:(SEL)action {

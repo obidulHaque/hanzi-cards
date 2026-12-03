@@ -1,7 +1,7 @@
 "use strict";
 
 const byId = id => document.getElementById(id);
-const number = new Intl.NumberFormat("bn-BD");
+const number = new Intl.NumberFormat("bn-BD", {numberingSystem: "beng"});
 const host = window.flashcardHost;
 const lastIndex = CARDS.length - 1;
 let index = Number.isInteger(host?.initialIndex)

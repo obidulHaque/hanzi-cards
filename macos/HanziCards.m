@@ -38,6 +38,8 @@ static const NSSize MinimumSize = {250, 246};
     [editMenu addItemWithTitle:@"কপি" action:@selector(copy:) keyEquivalent:@"c"];
     [editMenu addItemWithTitle:@"পেস্ট" action:@selector(paste:) keyEquivalent:@"v"];
     [editMenu addItemWithTitle:@"সব নির্বাচন করুন" action:@selector(selectAll:) keyEquivalent:@"a"];
+    [editMenu addItem:NSMenuItem.separatorItem];
+    [editMenu addItemWithTitle:@"কার্ড খুঁজুন…" action:@selector(focusCardSearch:) keyEquivalent:@"k"].target = self;
     editItem.submenu = editMenu;
 
     NSMenuItem *windowItem = [[NSMenuItem alloc] init];
@@ -53,6 +55,11 @@ static const NSSize MinimumSize = {250, 246};
     screenItem.keyEquivalentModifierMask = NSEventModifierFlagCommand | NSEventModifierFlagControl;
     windowItem.submenu = windowMenu;
     NSApp.mainMenu = menuBar;
+}
+
+- (void)focusCardSearch:(id)sender {
+    [self.panel makeFirstResponder:self.webView];
+    [self.webView evaluateJavaScript:@"window.focusCardSearch?.()" completionHandler:nil];
 }
 
 - (void)restoreFrame {
@@ -192,8 +199,8 @@ static const NSSize MinimumSize = {250, 246};
         [self.panel standardWindowButton:type.unsignedIntegerValue].hidden = YES;
     }
     [self.panel setFrame:contentFrame display:NO];
-    self.panel.backgroundColor = [NSColor colorWithSRGBRed:252/255.0 green:250/255.0
-                                                      blue:243/255.0 alpha:1];
+    self.panel.backgroundColor = [NSColor colorWithSRGBRed:251/255.0 green:250/255.0
+                                                      blue:247/255.0 alpha:1];
     [self restoreFrame];
     self.panel.delegate = self;
 
@@ -206,6 +213,7 @@ static const NSSize MinimumSize = {250, 246};
     NSRect titleRect, webRect;
     NSDivideRect(area, &titleRect, &webRect, CardTitleBarHeight, NSMaxYEdge);
     self.webView = [[WKWebView alloc] initWithFrame:webRect configuration:config];
+    self.webView.underPageBackgroundColor = self.panel.backgroundColor;
     self.webView.navigationDelegate = self;
     self.webView.autoresizingMask = NSViewWidthSizable | NSViewHeightSizable;
     [container addSubview:self.webView];

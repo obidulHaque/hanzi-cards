@@ -13,7 +13,9 @@ Both downloads include the complete deck. The Windows app uses .NET Framework 4.
 
 ## Study
 
-Click **তালিকা** to browse the deck or filter by HSK level. Search by Chinese word, pinyin, Bengali meaning, or card number. Pick a result to jump to that card. Use **←** and **→** to move between cards.
+![Compact study window with the word, pinyin, Bengali meaning, example sentence and listening controls.](docs/study-view.png)
+
+Click **তালিকা** to browse the deck or filter by HSK level. Press **⌘K** on Mac or **Ctrl+K** on Windows to focus the search. Search by Chinese word, pinyin, Bengali meaning, or card number. Pick a result to jump to that card. Use **←** and **→** to move between cards.
 
 Each word and example sentence has two listening buttons. Press the **speaker (1×)** to hear Mandarin at normal speed, or the **turtle (¾×)** to hear the same voice slowly with its pitch preserved. Click the playing button to stop. All 2,000 clips are included for offline listening. You can hear native Mandarin speakers on 956 headwords and on the example sentences for cards 71 and 210. The remaining clips use a synthesized Mandarin voice that follows the card’s pinyin. [Recording credits and licenses](web/audio-credits.txt)
 
@@ -31,7 +33,8 @@ Open this folder in your code editor. To preview a change to the cards or interf
 | Button text and the structure of the card | [web/index.html](web/index.html) |
 | Next, previous, keyboard navigation, and card display | [web/cards-ui.js](web/cards-ui.js) |
 | Listening buttons, playback speed, and bundled pronunciation | [web/pronunciation.js](web/pronunciation.js) and [audio generation instructions](tools/AUDIO.md) |
-| Sidebar, search, and HSK filters | [web/sidebar.js](web/sidebar.js) |
+| Sidebar, search, and HSK filters | [web/sidebar.js](web/sidebar.js) and [web/library.css](web/library.css) |
+| App icon artwork for both platforms | [tools/make_icon.py](tools/make_icon.py) |
 | Mac window behavior and traffic-light controls | [macos/HanziCards.m](macos/HanziCards.m) and [macos/TitleBar.m](macos/TitleBar.m) |
 | Mac corner resize grip | [macos/ResizeGrip.m](macos/ResizeGrip.m) |
 | Windows window behavior and traffic-light controls | [windows/HanziCards.cs](windows/HanziCards.cs) and [windows/Window.xaml](windows/Window.xaml) |

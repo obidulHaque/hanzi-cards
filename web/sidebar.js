@@ -3,6 +3,7 @@
 const sidebar = byId("card-sidebar");
 const opener = byId("open-sidebar");
 const search = byId("card-search");
+const clearSearch = byId("clear-search");
 const list = byId("card-list");
 const filters = byId("level-filters");
 const filterButtons = Array.from(filters.querySelectorAll("button"));
@@ -17,7 +18,7 @@ const searchEntries = CARDS.map((card, position) => ({
   card, position, pinyin: foldPinyin(card.pinyin), meaning: card.meaning.normalize("NFC")
 }));
 
-function setActiveRow(row, reveal) {
+function setActiveRow(row, alignment) {
   if (activeRow) activeRow.setAttribute("aria-selected", "false");
   activeRow = row;
   if (!row) {
@@ -26,7 +27,7 @@ function setActiveRow(row, reveal) {
   }
   row.setAttribute("aria-selected", "true");
   list.setAttribute("aria-activedescendant", row.id);
-  if (reveal) row.scrollIntoView({block: "nearest"});
+  if (alignment) row.scrollIntoView({block: alignment});
 }
 
 function makeCardRow(entry) {
@@ -42,8 +43,6 @@ function makeCardRow(entry) {
   const numberLabel = document.createElement("span");
   numberLabel.className = "row-number";
   numberLabel.textContent = number.format(card.id);
-  const text = document.createElement("div");
-  text.className = "row-text";
   const wordLine = document.createElement("div");
   wordLine.className = "row-reading";
   const wordLabel = document.createElement("span");
@@ -58,8 +57,7 @@ function makeCardRow(entry) {
   translation.className = "row-meaning";
   translation.textContent = card.meaning;
   wordLine.append(wordLabel, romanization);
-  text.append(wordLine, translation);
-  row.append(numberLabel, text);
+  row.append(wordLine, numberLabel, translation);
   return row;
 }
 
@@ -80,24 +78,39 @@ function showResults(preferCurrent = false) {
   list.replaceChildren(rows);
   list.hidden = matches.length === 0;
   byId("card-empty").hidden = matches.length !== 0;
-  byId("result-count").textContent = number.format(matches.length) + "টি কার্ড";
+  byId("library-count").textContent = number.format(matches.length) + "টি";
+  clearSearch.hidden = !search.value;
   list.scrollTop = 0;
   const currentRow = preferCurrent ? list.querySelector('[aria-current="true"]') : null;
-  setActiveRow(currentRow || list.firstElementChild, Boolean(currentRow));
+  setActiveRow(currentRow || list.firstElementChild);
+  if (currentRow) {
+    // Open around the current card with a complete first row even in a short window.
+    let first = currentRow;
+    const spaceAbove = (list.clientHeight - currentRow.offsetHeight) / 2;
+    while (first.previousElementSibling &&
+           currentRow.offsetTop - first.previousElementSibling.offsetTop <= spaceAbove) {
+      first = first.previousElementSibling;
+    }
+    if (first.previousElementSibling) first.scrollIntoView({block: "start"});
+  }
+}
+
+function resetLibrary() {
+  search.value = "";
+  levelFilter = 0;
+  for (const button of filterButtons) button.setAttribute("aria-pressed", String(button.dataset.level === "0"));
+  search.focus();
+  showResults(true);
 }
 
 function openSidebar() {
   stopPronunciation();
   sidebar.hidden = false;
   opener.setAttribute("aria-expanded", "true");
-  search.value = "";
-  levelFilter = 0;
-  for (const button of filterButtons) button.setAttribute("aria-pressed", String(button.dataset.level === "0"));
-  search.focus();
   for (const element of document.body.children) {
     if (element !== sidebar) element.inert = true;
   }
-  showResults(true);
+  resetLibrary();
 }
 
 function closeSidebar() {
@@ -116,11 +129,33 @@ function chooseRow(row) {
 }
 
 opener.addEventListener("click", openSidebar);
+const shortcut = /Mac/i.test(navigator.platform) ? "⌘K" : "Ctrl+K";
+opener.title = "কার্ডের তালিকা খুলুন (" + shortcut + ")";
+opener.setAttribute("aria-keyshortcuts", "Meta+K Control+K");
+function focusCardSearch() {
+  if (sidebar.hidden) openSidebar();
+  else {
+    search.focus();
+    search.select();
+  }
+}
+document.addEventListener("keydown", event => {
+  if (event.isComposing || event.altKey || event.shiftKey || event.metaKey === event.ctrlKey) return;
+  if (event.key.toLowerCase() !== "k") return;
+  event.preventDefault();
+  focusCardSearch();
+});
 byId("close-sidebar").addEventListener("click", closeSidebar);
 sidebar.addEventListener("click", event => {
   if (event.target === sidebar) closeSidebar();
 });
 search.addEventListener("input", () => showResults());
+clearSearch.addEventListener("click", () => {
+  search.value = "";
+  search.focus();
+  showResults(true);
+});
+byId("reset-library").addEventListener("click", resetLibrary);
 filters.addEventListener("click", event => {
   const button = event.target.closest("button[data-level]");
   if (!button) return;
@@ -142,8 +177,8 @@ sidebar.addEventListener("keydown", event => {
   if (event.key === "Tab") {
     const first = byId("close-sidebar");
     const scrollControl = byId("list-scroll");
-    const last = !scrollControl.parentElement.hidden ? scrollControl
-      : list.hidden ? filterButtons[filterButtons.length - 1] : list;
+    const last = list.hidden ? byId("reset-library")
+      : scrollControl.parentElement.hidden ? list : scrollControl;
     if (event.shiftKey && event.target === first) { event.preventDefault(); last.focus(); }
     if (!event.shiftKey && event.target === last) { event.preventDefault(); first.focus(); }
     return;
@@ -160,9 +195,9 @@ sidebar.addEventListener("keydown", event => {
       if (adjacent) row = adjacent;
     }
     list.focus();
-    setActiveRow(row, true);
+    setActiveRow(row, "nearest");
   } else if (fromList && (event.key === "Home" || event.key === "End")) {
     event.preventDefault();
-    setActiveRow(event.key === "Home" ? list.firstElementChild : list.lastElementChild, true);
+    setActiveRow(event.key === "Home" ? list.firstElementChild : list.lastElementChild, "nearest");
   }
 });

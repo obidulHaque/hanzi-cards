@@ -21,8 +21,8 @@ using Rectangle = System.Drawing.Rectangle;
 [assembly: AssemblyTitle("Hanzi Cards")]
 [assembly: AssemblyProduct("Hanzi Cards")]
 [assembly: AssemblyDescription("Chinese flashcards with pinyin and Bengali examples")]
-[assembly: AssemblyVersion("1.3.0.0")]
-[assembly: AssemblyFileVersion("1.3.0.0")]
+[assembly: AssemblyVersion("1.4.0.0")]
+[assembly: AssemblyFileVersion("1.4.0.0")]
 
 internal sealed class HanziCards
 {
@@ -56,7 +56,7 @@ internal sealed class HanziCards
     private HanziCards(Window window)
     {
         this.window = window;
-        webView = new WebView2 { DefaultBackgroundColor = System.Drawing.Color.FromArgb(252, 250, 243) };
+        webView = new WebView2 { DefaultBackgroundColor = System.Drawing.Color.FromArgb(251, 250, 247) };
         ((Grid)window.FindName("CardArea")).Children.Add(webView);
         ((Button)window.FindName("Minimize")).Click += (sender, e) => window.WindowState = WindowState.Minimized;
         ((Button)window.FindName("CloseCard")).Click += (sender, e) => window.Close();
@@ -171,9 +171,17 @@ internal sealed class HanziCards
 
     private async void HandleCaptionKey(object sender, KeyEventArgs key)
     {
-        if (key.Key != Key.Escape || !(Keyboard.FocusedElement is Button)) return;
-        key.Handled = true;
+        if (!(Keyboard.FocusedElement is Button)) return;
         var core = webView.CoreWebView2;
+        if (key.Key == Key.K && Keyboard.Modifiers == ModifierKeys.Control && core != null)
+        {
+            key.Handled = true;
+            webView.Focus();
+            await core.ExecuteScriptAsync("window.focusCardSearch?.()");
+            return;
+        }
+        if (key.Key != Key.Escape) return;
+        key.Handled = true;
         if (core != null)
         {
             string handled = await core.ExecuteScriptAsync(@"(() => {

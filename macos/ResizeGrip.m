@@ -21,13 +21,13 @@ const CGFloat CardResizeGripSize = 24;
 
 - (void)drawRect:(NSRect)dirtyRect {
     NSBezierPath *ridges = [NSBezierPath bezierPath];
-    for (CGFloat length = 3; length <= 13; length += 5) {
+    for (CGFloat length = 4; length <= 9; length += 5) {
         [ridges moveToPoint:NSMakePoint(NSWidth(self.bounds) - 5 - length, 4.5)];
         [ridges lineToPoint:NSMakePoint(NSWidth(self.bounds) - 5, 4.5 + length)];
     }
-    ridges.lineWidth = 1.8;
+    ridges.lineWidth = 1.3;
     ridges.lineCapStyle = NSLineCapStyleRound;
-    [[NSColor colorWithSRGBRed:0.27 green:0.40 blue:0.34 alpha:1] setStroke];
+    [[NSColor colorWithSRGBRed:0.46 green:0.46 blue:0.52 alpha:1] setStroke];
     [ridges stroke];
 }
 

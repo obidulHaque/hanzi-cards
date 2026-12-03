@@ -7,6 +7,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; media-src 'self'; base-uri 'none'; form-action 'none'">
   <title>চীনা শব্দকার্ড</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="library.css">
   <script defer src="cards.js"></script>
   <script defer src="cards-ui.js"></script>
   <script defer src="pronunciation.js"></script>
@@ -16,7 +17,10 @@
 <body>
   <header>
     <div class="deck-tools">
-      <button id="open-sidebar" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="card-sidebar" title="কার্ডের তালিকা খুলুন"><span class="cards-icon" aria-hidden="true"></span>তালিকা</button>
+      <button id="open-sidebar" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="card-sidebar" title="কার্ডের তালিকা খুলুন">
+        <svg class="library-icon" viewBox="0 0 20 20" aria-hidden="true"><rect x="2.5" y="3.5" width="15" height="13" rx="2"/><path d="M7.5 4v12M10.5 7.5h4M10.5 10.5h3"/></svg>
+        তালিকা
+      </button>
       <span class="deck-name" id="level" lang="en"></span>
     </div>
     <div class="counter"><span>কার্ড</span> <b id="current"></b><span aria-hidden="true"> / </span><span id="total"></span></div>
@@ -32,12 +36,17 @@
           <div id="pinyin" class="pinyin" lang="zh-Latn"></div>
           <div class="listen-controls" data-clip="word" role="group" aria-label="শব্দের উচ্চারণ"></div>
         </div>
-        <div id="meaning"></div>
-        <p id="context" lang="zh-CN" hidden></p>
+        <div class="definition">
+          <div id="meaning"></div>
+          <p id="context" lang="zh-CN" hidden></p>
+        </div>
       </section>
       <section class="example" aria-labelledby="example-label">
         <div class="example-heading">
-          <h2 id="example-label">উদাহরণ</h2>
+          <h2 id="example-label">
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2.5 4.5c2.7-.7 5.2-.2 7.5 1.4 2.3-1.6 4.8-2.1 7.5-1.4v10.3c-2.7-.7-5.2-.2-7.5 1.4-2.3-1.6-4.8-2.1-7.5-1.4zM10 6v10"/></svg>
+            উদাহরণ বাক্য
+          </h2>
           <div class="listen-controls" data-clip="sentence" role="group" aria-label="বাক্যের উচ্চারণ"></div>
         </div>
         <p id="example-zh" lang="zh-CN"></p>
@@ -51,20 +60,28 @@
     <input type="range" id="card-scroll" min="0" value="0" step="any" aria-controls="study-card" aria-orientation="vertical" aria-label="কার্ড স্ক্রল করুন">
   </div>
   <nav aria-label="কার্ড বদলান">
-    <button id="previous" type="button" aria-keyshortcuts="ArrowLeft" title="আগের কার্ড (←)"><span class="arrow back" aria-hidden="true"></span>আগের</button>
-    <button id="next" type="button" aria-keyshortcuts="ArrowRight" title="পরের কার্ড (→)">পরের<span class="arrow" aria-hidden="true"></span></button>
+    <button id="previous" type="button" aria-keyshortcuts="ArrowLeft" title="আগের কার্ড (←)"><svg class="arrow back" viewBox="0 0 20 20" aria-hidden="true"><path d="M3.5 10h13m-5-5 5 5-5 5"/></svg>আগের</button>
+    <button id="next" type="button" aria-keyshortcuts="ArrowRight" title="পরের কার্ড (→)">পরের<svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M3.5 10h13m-5-5 5 5-5 5"/></svg></button>
   </nav>
   <div id="announcement" role="status" class="visually-hidden"></div>
   <div id="card-sidebar" role="dialog" aria-modal="true" aria-labelledby="sidebar-title" hidden>
     <div class="sidebar-panel">
       <div class="sidebar-tools">
         <div class="sidebar-heading">
-          <h2 id="sidebar-title">কার্ডের তালিকা</h2>
-          <button id="close-sidebar" type="button" aria-label="তালিকা বন্ধ করুন" title="তালিকা বন্ধ করুন (Esc)"><span aria-hidden="true">×</span></button>
+          <div class="library-title">
+            <h2 id="sidebar-title">কার্ডের তালিকা</h2>
+            <span id="result-count" role="status" aria-atomic="true"><span id="library-count"></span><span class="visually-hidden"> কার্ড</span></span>
+          </div>
+          <button id="close-sidebar" type="button" aria-label="তালিকা বন্ধ করুন" title="তালিকা বন্ধ করুন (Esc)">
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15"/></svg>
+          </button>
         </div>
         <div class="search-field">
-          <span class="search-icon" aria-hidden="true"></span>
+          <svg class="library-search-icon" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m13 13 4 4"/></svg>
           <input id="card-search" type="search" autocomplete="off" spellcheck="false" aria-label="শব্দ, পিনইন, বাংলা অর্থ বা কার্ড নম্বর দিয়ে খুঁজুন" aria-controls="card-list" placeholder="শব্দ, পিনইন, অর্থ বা নম্বর">
+          <button id="clear-search" type="button" aria-label="অনুসন্ধান মুছুন" title="অনুসন্ধান মুছুন" hidden>
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m6 6 8 8M14 6l-8 8"/></svg>
+          </button>
         </div>
         <div id="level-filters" role="group" aria-label="HSK স্তর">
           <button type="button" data-level="0" aria-pressed="true">সব</button>
@@ -73,12 +90,14 @@
           <button type="button" data-level="3" aria-pressed="false" lang="en">HSK 3</button>
         </div>
       </div>
-      <div id="result-count" role="status"></div>
       <div id="card-list" role="listbox" aria-label="কার্ড বেছে নিন" tabindex="0"></div>
       <div class="scroll-rail" hidden>
         <input type="range" id="list-scroll" min="0" value="0" step="any" aria-controls="card-list" aria-orientation="vertical" aria-label="তালিকা স্ক্রল করুন">
       </div>
-      <p id="card-empty" hidden>কোনো কার্ড পাওয়া যায়নি।</p>
+      <div id="card-empty" hidden>
+        <p>কোনো কার্ড পাওয়া যায়নি।</p>
+        <button id="reset-library" type="button">সব কার্ড দেখুন</button>
+      </div>
     </div>
   </div>
   <template id="listen-buttons">
