@@ -29,6 +29,7 @@
     <None Remove="Window.xaml" />
     <EmbeddedResource Include="Window.xaml" LogicalName="Window.xaml" />
     <Content Include="../web/**/*" Link="web/%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../web/audio-credits.txt" Link="Audio credits.txt" CopyToOutputDirectory="PreserveNewest" />
     <None Update="Read Me.txt;licenses/*.txt" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 </Project>

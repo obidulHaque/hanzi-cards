@@ -4,11 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; media-src 'self'; base-uri 'none'; form-action 'none'">
   <title>চীনা শব্দকার্ড</title>
   <link rel="stylesheet" href="style.css">
   <script defer src="cards.js"></script>
   <script defer src="cards-ui.js"></script>
+  <script defer src="pronunciation.js"></script>
   <script defer src="sidebar.js"></script>
   <script defer src="scrollbar.js"></script>
 </head>
@@ -27,16 +28,23 @@
         <div class="word-line">
           <h1 id="word" lang="zh-CN"></h1><sup id="sense" hidden></sup>
         </div>
-        <div id="pinyin" class="pinyin" lang="zh-Latn"></div>
+        <div class="word-reading">
+          <div id="pinyin" class="pinyin" lang="zh-Latn"></div>
+          <div class="listen-controls" data-clip="word" role="group" aria-label="শব্দের উচ্চারণ"></div>
+        </div>
         <div id="meaning"></div>
         <p id="context" lang="zh-CN" hidden></p>
       </section>
       <section class="example" aria-labelledby="example-label">
-        <h2 id="example-label">উদাহরণ</h2>
+        <div class="example-heading">
+          <h2 id="example-label">উদাহরণ</h2>
+          <div class="listen-controls" data-clip="sentence" role="group" aria-label="বাক্যের উচ্চারণ"></div>
+        </div>
         <p id="example-zh" lang="zh-CN"></p>
         <p id="example-pinyin" lang="zh-Latn"></p>
         <p id="example-bn"></p>
       </section>
+      <p id="audio-error" role="status" hidden></p>
     </article>
   </main>
   <div class="scroll-rail" hidden>
@@ -73,5 +81,15 @@
       <p id="card-empty" hidden>কোনো কার্ড পাওয়া যায়নি।</p>
     </div>
   </div>
+  <template id="listen-buttons">
+    <button type="button" data-rate="1" aria-pressed="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3z M15.5 8.5a5 5 0 0 1 0 7 M18 5.5a9 9 0 0 1 0 13"/></svg>
+      <span aria-hidden="true">1×</span>
+    </button>
+    <button type="button" data-rate="0.75" aria-pressed="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 13a7 7 0 0 1 14 0 M2 13.5h15.5l1.3-2.7a2.1 2.1 0 0 1 4 .9v1.1c0 1-1 1.9-2.1 1.9h-2.4l-1.4 1.6H4.8z M6 16.4l-.7 2 M14.4 16.4l.7 2 M2.3 13.7l-1.1-1.5"/></svg>
+      <span aria-hidden="true">¾×</span>
+    </button>
+  </template>
 </body>
 </html>

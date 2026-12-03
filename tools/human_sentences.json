@@ -1,0 +1,26 @@
+{
+  "sentences": {
+    "71": {
+      "word": "今天天气很好。",
+      "pinyin": "Jīntiān tiānqì hěn hǎo.",
+      "source_pinyin": "jin1 tian1 tian1 qi4 hen2 hao3",
+      "path": "aishell3/SSB03540428.mp3",
+      "url": "https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB0354/SSB03540428.mp3",
+      "sha256": "44854359424a04b67687c8b9327797a32b8a30b15355d367c8b6eb6d71a392ab",
+      "speaker": "SSB0354"
+    },
+    "210": {
+      "word": "你听见了吗？",
+      "pinyin": "Nǐ tīngjiàn le ma?",
+      "source_pinyin": "ni3 ting1 jian4 le5 ma5 yue1 han4 xi3 huan1 wo3 de5 hua4",
+      "source_text": "你听见了吗约翰喜欢我的画",
+      "path": "aishell3/SSB07620036.mp3",
+      "url": "https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB0762/SSB07620036.mp3",
+      "sha256": "ad5b20f27bfeb7d1197f44c8e51cbb24fa2fffd889c48f7526821d772a867ebb",
+      "speaker": "SSB0762",
+      "recording_id": "SSB07620036",
+      "start_seconds": 0.26,
+      "end_seconds": 1.31
+    }
+  }
+}

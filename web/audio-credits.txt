@@ -1,0 +1,1234 @@
+Hanzi Cards pronunciation credits
+
+The app includes human recordings for 956 headwords and 2 example sentences.
+The indexes below identify each card, its text, and the recording source.
+The normal and slow buttons play the same recording. The app slows playback
+to 75% while preserving pitch. The remaining 44 headwords and 998
+example sentences use the MeloTTS-Chinese synthetic Mandarin voice from
+MyShell.ai, https://huggingface.co/myshell-ai/MeloTTS-Chinese .
+
+Recording credits and licenses
+
+Wang • 342 cards. Chen Wang (王琛), Mandarin syllables with lexical tones.
+Copyright © 2013 Wang Chen, Lopez Hugo and Vion Nicolas. Recorded by Chen
+Wang for the zh_syllabs collection. Hugo Lopez managed and packaged the
+recordings. Nicolas Vion provided recording software and technical support.
+These recordings and their adapted clips are licensed under CC BY-SA 3.0
+Unported, https://creativecommons.org/licenses/by-sa/3.0/ . Each linked
+original MP3 contains its creator, its license and its spoken syllable.
+
+Tan • 542 cards. Yue Tan, Chinese Mandarin words recorded by Université de Caen.
+Copyright © 2009 Yue Tan. These recordings and their adapted clips are licensed
+under CC BY-SA 3.0 United States, https://creativecommons.org/licenses/by-sa/3.0/us/ .
+Hugo Lopez packaged these recordings for Audio-cmn, with technical support and
+recording software by Nicolas Vion. Original collection and credits are at
+https://www.yojik.eu/audiocollections/detailled/cmn-caen-tan/readme.txt .
+The recorded word and pinyin appear in the original index at
+https://www.yojik.eu/audiocollections/detailled/cmn-caen-tan/flac/index.xml .
+
+Wang and Tan collection documentation, pinned to the version used here, is at
+https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/README.md .
+
+Gao • 7 cards. Wei Gao, Mandarin words from the Shtooka Project HSK 1
+collection. Copyright © 2006 Wei Gao and Nicolas Vion. CC BY 2.0 France,
+https://creativecommons.org/licenses/by/2.0/fr/ . The original description is at
+https://www.yojik.eu/audiocollections/detailled/cmn-balm-hsk1/readme.txt .
+
+Congcong • 11 cards. Congcong, Mandarin vocabulary recordings from the
+Shtooka Project. Copyright © 2010 Association Shtooka. CC BY 3.0 United States,
+https://creativecommons.org/licenses/by/3.0/us/ . The original description is at
+https://www.yojik.eu/audiocollections/detailled/cmn-balm-congcong/readme.txt .
+
+AISHELL • 47 headwords and 2 recorded examples. AISHELL-3, Beijing Shell Shell Technology Co., Ltd.
+The original corpus is available from https://www.openslr.org/93/ . The linked
+source recordings were converted from WAV to mono 24 kHz, 48 kbps MP3 by the
+mandarin-sentence-audio project. Each source recording ID includes its speaker
+ID. Source and adaptation are licensed under the Apache License, Version 2.0,
+reproduced below. Upstream notice and original corpus documentation are at
+https://github.com/fbngrm/mandarin-sentence-audio/blob/d5517c95830785e077c2fc10e6587f425066da9a/NOTICE.md .
+The corpus is described in “AISHELL-3: A Multi-speaker Mandarin TTS Corpus
+and the Baselines,” by Yao Shi, Hui Bu, Xin Xu, Shaoji Zhang and Ming Li,
+https://arxiv.org/abs/2010.11567 .
+
+CanonNi • 7 cards. CanonNi, Mandarin word recordings for Lingua Libre,
+archived on Wikimedia Commons. Released under CC0 1.0 Universal,
+https://creativecommons.org/publicdomain/zero/1.0/ . The individual file pages
+linked below credit the speaker and link to the original WAV files.
+
+Changes for this app
+
+Hanzi Cards reduced excess silence at the start and end of each recording,
+added short fades at the edges, adjusted playback levels and encoded the clips
+as mono MP3 at 32 kHz and 64 kbps. The source recording and its license are
+identified below for each clip. Start and end times appear for excerpts.
+In the app, the corresponding filename consists
+of the four-digit card number followed by -word.mp3 in the audio folder.
+
+Card	Word	Pinyin	Collection	Source
+0001	爱	ài	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ai4.mp3
+0002	八	bā	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ba1.mp3
+0003	爸爸	bàba	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%88%B8%E7%88%B8.mp3
+0004	吧	ba	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%90%A7.mp3
+0005	白天	báitiān	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%99%BD%E5%A4%A9.mp3
+0006	百	bǎi	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-bai3.mp3
+0007	半	bàn	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ban4.mp3
+0008	包子	bāozi	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%8C%85%E5%AD%90.mp3
+0009	杯子	bēizi	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%9D%AF%E5%AD%90.mp3
+0010	本	běn	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ben3.mp3
+0011	边	biān	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-bian1.mp3
+0012	病	bìng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-bing4.mp3
+0013	不	bù	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-bu4.mp3
+0014	不客气	bú kèqi	Congcong	https://www.yojik.eu/audiocollections/detailled/cmn-balm-congcong/flac/cmn-bd35add6.flac
+0015	不要	búyào	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%B8%8D%E8%A6%81.mp3
+0016	菜	cài	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-cai4.mp3
+0017	茶	chá	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-cha2.mp3
+0018	唱	chàng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-chang4.mp3
+0019	超市	chāoshì	AISHELL	https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB1055/SSB10550493.mp3  [红星超市 • 1.178–2.304 s]
+0020	车	chē	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-che1.mp3
+0021	吃	chī	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-chi1.mp3
+0022	出租车	chūzūchē	Congcong	https://www.yojik.eu/audiocollections/detailled/cmn-balm-congcong/flac/cmn-ae198259.flac
+0023	穿	chuān	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-chuan1.mp3
+0024	打电话	dǎ diànhuà	Congcong	https://www.yojik.eu/audiocollections/detailled/cmn-balm-congcong/flac/cmn-38cac41a.flac
+0025	大	dà	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-da4.mp3
+0026	大家	dàjiā	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%A4%A7%E5%AE%B6.mp3
+0027	大学	dàxué	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%A4%A7%E5%AD%A6.mp3
+0028	大学生	dàxuéshēng	AISHELL	https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB0038/SSB00380286.mp3  [本是前途无量的大学生 • 1.373–2.570 s]
+0029	到	dào	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-dao4.mp3
+0030	的	de	Gao	https://www.yojik.eu/audiocollections/detailled/cmn-balm-hsk1/flac/cmn-470ae9d0.flac
+0031	弟弟	dìdi	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%BC%9F%E5%BC%9F.mp3
+0032	第	dì	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-di4.mp3
+0033	点	diǎn	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-dian3.mp3
+0034	电话	diànhuà	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%94%B5%E8%AF%9D.mp3
+0035	电脑	diànnǎo	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%94%B5%E8%84%91.mp3
+0036	电视	diànshì	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%94%B5%E8%A7%86.mp3
+0037	电影	diànyǐng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%94%B5%E5%BD%B1.mp3
+0038	电影院	diànyǐngyuàn	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%94%B5%E5%BD%B1%E9%99%A2.mp3
+0039	店	diàn	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-dian4.mp3
+0040	东西	dōngxi	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%B8%9C%E8%A5%BF.mp3
+0041	都	dōu	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-dou1.mp3
+0042	读	dú	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-du2.mp3
+0043	读书	dúshū	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%AF%BB%E4%B9%A6.mp3
+0044	对	duì	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-dui4.mp3
+0045	对不起	duìbuqǐ	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%AF%B9%E4%B8%8D%E8%B5%B7.mp3
+0046	多	duō	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-duo1.mp3
+0047	多少	duōshao	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%A4%9A%E5%B0%91.mp3
+0048	儿子	érzi	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%84%BF%E5%AD%90.mp3
+0049	二	èr	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-er4.mp3
+0050	饭	fàn	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-fan4.mp3
+0051	饭店	fàndiàn	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E9%A5%AD%E5%BA%97.mp3
+0052	房间	fángjiān	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%88%BF%E9%97%B4.mp3
+0053	飞机	fēijī	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E9%A3%9E%E6%9C%BA.mp3
+0054	非常	fēicháng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E9%9D%9E%E5%B8%B8.mp3
+0055	分	fēn	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-fen1.mp3
+0056	分钟	fēnzhōng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%88%86%E9%92%9F.mp3
+0057	高兴	gāoxìng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E9%AB%98%E5%85%B4.mp3
+0058	哥哥	gēge	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%93%A5%E5%93%A5.mp3
+0059	歌	gē	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ge1.mp3
+0060	个	gè	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ge4.mp3
+0061	给	gěi	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-gei3.mp3
+0062	工作	gōngzuò	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%B7%A5%E4%BD%9C.mp3
+0063	公司	gōngsī	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%85%AC%E5%8F%B8.mp3
+0064	狗	gǒu	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-gou3.mp3
+0065	贵	guì	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-gui4.mp3
+0066	国	guó	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-guo2.mp3
+0067	还	hái	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-hai2.mp3
+0068	孩子	háizi	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%AD%A9%E5%AD%90.mp3
+0069	汉语	Hànyǔ	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%B1%89%E8%AF%AD.mp3
+0070	汉字	Hànzì	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%B1%89%E5%AD%97.mp3
+0071	好	hǎo	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-hao3.mp3
+0072	好吃	hǎochī	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%A5%BD%E5%90%83.mp3
+0073	好看	hǎokàn	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%A5%BD%E7%9C%8B.mp3
+0074	好听	hǎotīng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%A5%BD%E5%90%AC.mp3
+0075	好玩儿	hǎowánr	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%A5%BD%E7%8E%A9%E5%84%BF.mp3
+0076	号	hào	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-hao4.mp3
+0077	喝	hē	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-he1.mp3
+0078	和	hé	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-he2.mp3
+0079	很	hěn	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-hen3.mp3
+0080	后	hòu	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-hou4.mp3
+0081	回	huí	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-hui2.mp3
+0082	会	huì	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-hui4.mp3
+0083	火车	huǒchē	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%81%AB%E8%BD%A6.mp3
+0084	鸡蛋	jīdàn	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E9%B8%A1%E8%9B%8B.mp3
+0085	几	jǐ	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ji3.mp3
+0086	家	jiā	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-jia1.mp3
+0087	家人	jiārén	AISHELL	https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB0702/SSB07020433.mp3  [你帮我照顾家人 • 1.087–2.016 s]
+0088	见	jiàn	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-jian4.mp3
+0089	件	jiàn	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-jian4.mp3
+0090	饺子	jiǎozi	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E9%A5%BA%E5%AD%90.mp3
+0091	叫	jiào	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-jiao4.mp3
+0092	姐姐	jiějie	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%A7%90%E5%A7%90.mp3
+0093	今年	jīnnián	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%BB%8A%E5%B9%B4.mp3
+0094	今天	jīntiān	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%BB%8A%E5%A4%A9.mp3
+0095	九	jiǔ	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-jiu3.mp3
+0096	觉得	juéde	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%A7%89%E5%BE%97.mp3
+0097	开	kāi	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-kai1.mp3
+0098	开车	kāichē	Congcong	https://www.yojik.eu/audiocollections/detailled/cmn-balm-congcong/flac/cmn-060a2f8c.flac
+0099	看	kàn	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-kan4.mp3
+0100	看病	kànbìng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%9C%8B%E7%97%85.mp3
+0101	看见	kànjiàn	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%9C%8B%E8%A7%81.mp3
+0102	可以	kěyǐ	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%8F%AF%E4%BB%A5.mp3
+0103	课	kè	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ke4.mp3
+0104	口	kǒu	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-kou3.mp3
+0105	块	kuài	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-kuai4.mp3
+0106	来	lái	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-lai2.mp3
+0107	老师	lǎoshī	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%80%81%E5%B8%88.mp3
+0108	了	le	Gao	https://www.yojik.eu/audiocollections/detailled/cmn-balm-hsk1/flac/cmn-628ff6f9.flac
+0109	冷	lěng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-leng3.mp3
+0110	里	lǐ	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-li3.mp3
+0111	两	liǎng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-liang3.mp3
+0112	零	líng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ling2.mp3
+0113	六	liù	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-liu4.mp3
+0114	妈妈	māma	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%A6%88%E5%A6%88.mp3
+0115	吗	ma	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%90%97.mp3
+0116	买	mǎi	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-mai3.mp3
+0117	卖	mài	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-mai4.mp3
+0118	忙	máng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-mang2.mp3
+0119	猫	māo	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-mao1.mp3
+0120	没关系	méi guānxi	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%B2%A1%E5%85%B3%E7%B3%BB.mp3
+0122	没有	méiyǒu	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%B2%A1%E6%9C%89.mp3
+0123	妹妹	mèimei	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%A6%B9%E5%A6%B9.mp3
+0124	们	men	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%BB%AC.mp3
+0125	米饭	mǐfàn	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%B1%B3%E9%A5%AD.mp3
+0126	面包	miànbāo	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E9%9D%A2%E5%8C%85.mp3
+0127	面条儿	miàntiáor	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E9%9D%A2%E6%9D%A1%E5%84%BF.mp3
+0128	名字	míngzi	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%90%8D%E5%AD%97.mp3
+0129	明年	míngnián	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%98%8E%E5%B9%B4.mp3
+0130	明天	míngtiān	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%98%8E%E5%A4%A9.mp3
+0131	哪	nǎ	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-na3.mp3
+0132	哪个	nǎge	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%93%AA%E4%B8%AA.mp3
+0133	哪里	nǎlǐ	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%93%AA%E9%87%8C.mp3
+0134	哪儿	nǎr	CanonNi	https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-CanonNi-%E5%93%AA%E5%84%BF.wav
+0135	哪些	nǎxiē	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%93%AA%E4%BA%9B.mp3
+0136	那	nà	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-na4.mp3
+0137	那边	nàbiān	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E9%82%A3%E8%BE%B9.mp3
+0138	那个	nàge	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E9%82%A3%E4%B8%AA.mp3
+0140	那儿	nàr	AISHELL	https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB0710/SSB07100266.mp3  [他们在那儿 • 0.912–1.400 s]
+0141	那些	nàxiē	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E9%82%A3%E4%BA%9B.mp3
+0142	男	nán	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-nan2.mp3
+0144	呢	ne	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%91%A2.mp3
+0145	能	néng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-neng2.mp3
+0146	你	nǐ	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ni3.mp3
+0147	你好	nǐ hǎo	Congcong	https://www.yojik.eu/audiocollections/detailled/cmn-balm-congcong/flac/cmn-50a2b841.flac
+0148	你们	nǐmen	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%BD%A0%E4%BB%AC.mp3
+0149	年	nián	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-nian2.mp3
+0150	您	nín	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-nin2.mp3
+0151	牛奶	niúnǎi	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%89%9B%E5%A5%B6.mp3
+0152	女	nǚ	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%A5%B3.mp3
+0153	女儿	nǚ’ér	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%A5%B3%E5%84%BF.mp3
+0155	女士	nǚshì	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%A5%B3%E5%A3%AB.mp3
+0156	朋友	péngyou	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%9C%8B%E5%8F%8B.mp3
+0157	便宜	piányi	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%BE%BF%E5%AE%9C.mp3
+0158	漂亮	piàoliang	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%BC%82%E4%BA%AE.mp3
+0159	苹果	píngguǒ	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%8B%B9%E6%9E%9C.mp3
+0160	七	qī	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-qi1.mp3
+0161	起床	qǐchuáng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%B5%B7%E5%BA%8A.mp3
+0162	千	qiān	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-qian1.mp3
+0163	前	qián	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-qian2.mp3
+0164	钱	qián	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-qian2.mp3
+0165	请	qǐng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-qing3.mp3
+0166	请问	qǐngwèn	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%AF%B7%E9%97%AE.mp3
+0167	去	qù	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-qu4.mp3
+0168	去年	qùnián	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%8E%BB%E5%B9%B4.mp3
+0169	热	rè	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-re4.mp3
+0170	人	rén	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ren2.mp3
+0171	认识	rènshi	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%AE%A4%E8%AF%86.mp3
+0172	日	rì	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ri4.mp3
+0173	三	sān	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-san1.mp3
+0174	商店	shāngdiàn	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%95%86%E5%BA%97.mp3
+0175	上	shàng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-shang4.mp3
+0176	上班	shàngbān	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%B8%8A%E7%8F%AD.mp3
+0177	上课	shàngkè	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%B8%8A%E8%AF%BE.mp3
+0178	上午	shàngwǔ	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%B8%8A%E5%8D%88.mp3
+0179	上学	shàngxué	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%B8%8A%E5%AD%A6.mp3
+0180	少	shǎo	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-shao3.mp3
+0181	谁	shéi/shuí	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-shei2.mp3
+0182	什么	shénme	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%BB%80%E4%B9%88.mp3
+0183	生病	shēngbìng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%94%9F%E7%97%85.mp3
+0184	十	shí	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-shi2.mp3
+0185	时候	shíhou	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%97%B6%E5%80%99.mp3
+0186	时间	shíjiān	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%97%B6%E9%97%B4.mp3
+0187	事	shì	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-shi4.mp3
+0188	是	shì	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-shi4.mp3
+0190	书	shū	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-shu1.mp3
+0191	书店	shūdiàn	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%B9%A6%E5%BA%97.mp3
+0192	水	shuǐ	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-shui3.mp3
+0193	水果	shuǐguǒ	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%B0%B4%E6%9E%9C.mp3
+0194	睡	shuì	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-shui4.mp3
+0195	睡觉	shuìjiào	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%9D%A1%E8%A7%89.mp3
+0196	说	shuō	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-shuo1.mp3
+0197	说话	shuōhuà	CanonNi	https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-CanonNi-%E8%AF%B4%E8%AF%9D.wav
+0198	四	sì	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-si4.mp3
+0199	岁	suì	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-sui4.mp3
+0200	他	tā	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ta1.mp3
+0201	他们	tāmen	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%BB%96%E4%BB%AC.mp3
+0202	它	tā	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ta1.mp3
+0203	它们	tāmen	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%AE%83%E4%BB%AC.mp3
+0204	她	tā	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ta1.mp3
+0205	她们	tāmen	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%A5%B9%E4%BB%AC.mp3
+0206	太	tài	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-tai4.mp3
+0207	天	tiān	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-tian1.mp3
+0208	天气	tiānqì	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%A4%A9%E6%B0%94.mp3
+0209	听	tīng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ting1.mp3
+0210	听见	tīngjiàn	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%90%AC%E8%A7%81.mp3
+0211	同学	tóngxué	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%90%8C%E5%AD%A6.mp3
+0212	外	wài	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-wai4.mp3
+0214	玩	wán	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-wan2.mp3
+0215	晚	wǎn	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-wan3.mp3
+0216	晚饭	wǎnfàn	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%99%9A%E9%A5%AD.mp3
+0217	晚上	wǎnshang	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%99%9A%E4%B8%8A.mp3
+0218	喂	wèi	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-wei4.mp3
+0219	问	wèn	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-wen4.mp3
+0220	问题	wèntí	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E9%97%AE%E9%A2%98.mp3
+0221	我	wǒ	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-wo3.mp3
+0222	我们	wǒmen	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%88%91%E4%BB%AC.mp3
+0223	五	wǔ	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-wu3.mp3
+0224	午饭	wǔfàn	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%8D%88%E9%A5%AD.mp3
+0225	喜欢	xǐhuan	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%96%9C%E6%AC%A2.mp3
+0226	下	xià	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-xia4.mp3
+0227	下班	xiàbān	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%B8%8B%E7%8F%AD.mp3
+0228	下课	xiàkè	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%B8%8B%E8%AF%BE.mp3
+0229	下午	xiàwǔ	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%B8%8B%E5%8D%88.mp3
+0230	下雨	xià yǔ	CanonNi	https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-CanonNi-%E4%B8%8B%E9%9B%A8.wav
+0231	先生	xiānsheng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%85%88%E7%94%9F.mp3
+0232	现在	xiànzài	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%8E%B0%E5%9C%A8.mp3
+0233	想	xiǎng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-xiang3.mp3
+0234	小	xiǎo	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-xiao3.mp3
+0235	小朋友	xiǎopéngyǒu	AISHELL	https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB1221/SSB12210348.mp3
+0236	小时	xiǎoshí	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%B0%8F%E6%97%B6.mp3
+0237	小学	xiǎoxué	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%B0%8F%E5%AD%A6.mp3
+0238	小学生	xiǎoxuéshēng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%B0%8F%E5%AD%A6%E7%94%9F.mp3
+0239	些	xiē	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-xie1.mp3
+0240	写	xiě	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-xie3.mp3
+0241	谢谢	xièxie	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%B0%A2%E8%B0%A2.mp3
+0242	新	xīn	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-xin1.mp3
+0243	星期	xīngqī	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%98%9F%E6%9C%9F.mp3
+0244	星期日	xīngqīrì	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%98%9F%E6%9C%9F%E6%97%A5.mp3
+0245	星期天	xīngqītiān	Congcong	https://www.yojik.eu/audiocollections/detailled/cmn-balm-congcong/flac/cmn-b140f6c8.flac
+0246	休息	xiūxi	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%BC%91%E6%81%AF.mp3
+0247	学	xué	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-xue2.mp3
+0248	学生	xuéshēng	AISHELL	https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB0316/SSB03160502.mp3  [学生补考的求情方式可以分为两种 • 0.000–0.828 s]
+0249	学习	xuéxí	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%AD%A6%E4%B9%A0.mp3
+0250	学校	xuéxiào	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%AD%A6%E6%A0%A1.mp3
+0251	雪	xuě	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-xue3.mp3
+0252	要	yào	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-yao4.mp3
+0253	也	yě	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ye3.mp3
+0254	一	yī	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-yi1.mp3
+0255	一半	yíbàn	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%B8%80%E5%8D%8A.mp3
+0256	一点儿	yìdiǎnr	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%B8%80%E7%82%B9%E5%84%BF.mp3
+0257	一下	yíxià	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%B8%80%E4%B8%8B.mp3
+0258	一些	yìxiē	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%B8%80%E4%BA%9B.mp3
+0259	衣服	yīfu	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%A1%A3%E6%9C%8D.mp3
+0260	医生	yīshēng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%8C%BB%E7%94%9F.mp3
+0261	医院	yīyuàn	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%8C%BB%E9%99%A2.mp3
+0262	椅子	yǐzi	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%A4%85%E5%AD%90.mp3
+0263	有	yǒu	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-you3.mp3
+0264	有的	yǒude	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%9C%89%E7%9A%84.mp3
+0265	有点儿	yǒudiǎnr	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%9C%89%E7%82%B9%E5%84%BF.mp3
+0266	有些	yǒuxiē	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%9C%89%E4%BA%9B.mp3
+0267	雨	yǔ	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-yu3.mp3
+0268	元	yuán	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-yuan2.mp3
+0269	月	yuè	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-yue4.mp3
+0270	再	zài	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-zai4.mp3
+0271	再见	zàijiàn	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%86%8D%E8%A7%81.mp3
+0272	在	zài	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-zai4.mp3
+0273	早	zǎo	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-zao3.mp3
+0274	早饭	zǎofàn	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%97%A9%E9%A5%AD.mp3
+0275	早上	zǎoshang	Congcong	https://www.yojik.eu/audiocollections/detailled/cmn-balm-congcong/flac/cmn-ad00c241.flac
+0276	怎么	zěnme	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%80%8E%E4%B9%88.mp3
+0277	怎么样	zěnmeyàng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%80%8E%E4%B9%88%E6%A0%B7.mp3
+0278	找	zhǎo	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-zhao3.mp3
+0279	这	zhè	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-zhe4.mp3
+0280	这边	zhèbiān	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%BF%99%E8%BE%B9.mp3
+0281	这个	zhège	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%BF%99%E4%B8%AA.mp3
+0282	这里	zhèlǐ	AISHELL	https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB1902/SSB19020109.mp3
+0283	这儿	zhèr	AISHELL	https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB0666/SSB06660203.mp3  [这儿就是图案 • 0.270–0.720 s]
+0284	这些	zhèxiē	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%BF%99%E4%BA%9B.mp3
+0285	真	zhēn	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-zhen1.mp3
+0286	正在	zhèngzài	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%AD%A3%E5%9C%A8.mp3
+0287	只	zhī	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-zhi1.mp3
+0288	知道	zhīdào	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%9F%A5%E9%81%93.mp3
+0289	中国	Zhōngguó	CanonNi	https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-CanonNi-%E4%B8%AD%E5%9B%BD.wav
+0290	中文	Zhōngwén	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%B8%AD%E6%96%87.mp3
+0291	中午	zhōngwǔ	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%B8%AD%E5%8D%88.mp3
+0292	中学	zhōngxué	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%B8%AD%E5%AD%A6.mp3
+0294	住	zhù	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-zhu4.mp3
+0295	桌子	zhuōzi	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%A1%8C%E5%AD%90.mp3
+0296	字	zì	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-zi4.mp3
+0297	昨天	zuótiān	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%98%A8%E5%A4%A9.mp3
+0298	坐	zuò	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-zuo4.mp3
+0299	做	zuò	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-zuo4.mp3
+0300	做饭	zuò fàn	AISHELL	https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB0380/SSB03800041.mp3  [发现有的住户屋里还存放了煤气罐做饭 • 4.064–5.040 s]
+0301	啊	a	Gao	https://www.yojik.eu/audiocollections/detailled/cmn-balm-hsk1/flac/cmn-ef1b451e.flac
+0302	爱好	àihào	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%88%B1%E5%A5%BD.mp3
+0304	班	bān	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ban1.mp3
+0305	帮	bāng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-bang1.mp3
+0306	帮忙	bāngmáng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%B8%AE%E5%BF%99.mp3
+0307	包	bāo	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-bao1.mp3
+0308	本子	běnzi	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%9C%AC%E5%AD%90.mp3
+0309	比	bǐ	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-bi3.mp3
+0310	笔	bǐ	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-bi3.mp3
+0311	别	bié	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-bie2.mp3
+0312	不错	búcuò	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%B8%8D%E9%94%99.mp3
+0313	不好意思	bù hǎoyìsi	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%B8%8D%E5%A5%BD%E6%84%8F%E6%80%9D.mp3
+0314	长	cháng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-chang2.mp3
+0315	车站	chēzhàn	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%BD%A6%E7%AB%99.mp3
+0316	出	chū	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-chu1.mp3
+0317	出国	chūguó	AISHELL	https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB0629/SSB06290177.mp3  [冰雪爱好者不得不选择出国 • 3.174–4.416 s]
+0318	出来	chūlái	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%87%BA%E6%9D%A5.mp3
+0319	出门	chūmén	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%87%BA%E9%97%A8.mp3
+0320	出去	chūqù	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%87%BA%E5%8E%BB.mp3
+0321	床	chuáng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-chuang2.mp3
+0322	词	cí	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ci2.mp3
+0323	次	cì	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ci4.mp3
+0324	从	cóng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-cong2.mp3
+0325	从小	cóngxiǎo	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%BB%8E%E5%B0%8F.mp3
+0326	错	cuò	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-cuo4.mp3
+0327	打	dǎ	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-da3.mp3
+0329	打开	dǎkāi	AISHELL	https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB1563/SSB15630050.mp3  [打开存在 • 0.000–0.846 s]
+0330	但	dàn	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-dan4.mp3
+0331	但是	dànshì	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%BD%86%E6%98%AF.mp3
+0332	地	de	Gao	https://www.yojik.eu/audiocollections/detailled/cmn-balm-hsk1/flac/cmn-facbd28d.flac
+0333	得	de	Gao	https://www.yojik.eu/audiocollections/detailled/cmn-balm-hsk1/flac/cmn-7c2f396e.flac
+0334	等	děng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-deng3.mp3
+0335	地铁	dìtiě	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%9C%B0%E9%93%81.mp3
+0336	点	diǎn	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-dian3.mp3
+0337	懂	dǒng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-dong3.mp3
+0338	动	dòng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-dong4.mp3
+0339	饭馆	fànguǎn	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E9%A5%AD%E9%A6%86.mp3
+0340	飞	fēi	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-fei1.mp3
+0341	高	gāo	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-gao1.mp3
+0342	高中	gāozhōng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E9%AB%98%E4%B8%AD.mp3
+0343	告诉	gàosu	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%91%8A%E8%AF%89.mp3
+0344	个子	gèzi	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%B8%AA%E5%AD%90.mp3
+0345	跟	gēn	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-gen1.mp3
+0346	公交车	gōngjiāochē	AISHELL	https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB0011/SSB00110326.mp3  [用自己的手机砸向公交车 • 2.200–3.384 s]
+0347	过	guò	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-guo4.mp3
+0348	过来	guòlái	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%BF%87%E6%9D%A5.mp3
+0349	过年	guònián	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%BF%87%E5%B9%B4.mp3
+0350	过去	guòqù	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%BF%87%E5%8E%BB.mp3
+0351	过	guo	AISHELL	https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB0307/SSB03070248.mp3  [特洛伊城从没被占领过 • 2.480–2.820 s]
+0354	红茶	hóngchá	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%BA%A2%E8%8C%B6.mp3
+0355	红色	hóngsè	AISHELL	https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB0601/SSB06010164.mp3  [柯林的手指因为打架而成红色 • 3.018–4.104 s]
+0356	后面	hòumiàn	AISHELL	https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB0033/SSB00330104.mp3  [他在我后面 • 0.828–1.824 s]
+0357	花	huā	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-hua1.mp3
+0358	花	huā	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-hua1.mp3
+0359	画	huà	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-hua4.mp3
+0360	坏	huài	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-huai4.mp3
+0361	回来	huílái	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%9B%9E%E6%9D%A5.mp3
+0362	回去	huíqù	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%9B%9E%E5%8E%BB.mp3
+0363	机场	jīchǎng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%9C%BA%E5%9C%BA.mp3
+0364	机票	jīpiào	AISHELL	https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB0435/SSB04350485.mp3  [他在某航空公司网站购买机票 • 3.138–4.104 s]
+0365	记得	jìde	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%AE%B0%E5%BE%97.mp3
+0366	间	jiān	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-jian1.mp3
+0367	教	jiāo	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-jiao1.mp3
+0368	教室	jiàoshì	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%95%99%E5%AE%A4.mp3
+0369	介绍	jièshào	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%BB%8B%E7%BB%8D.mp3
+0370	进	jìn	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-jin4.mp3
+0371	进来	jìnlái	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%BF%9B%E6%9D%A5.mp3
+0372	进去	jìnqù	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%BF%9B%E5%8E%BB.mp3
+0373	近	jìn	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-jin4.mp3
+0374	经常	jīngcháng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%BB%8F%E5%B8%B8.mp3
+0375	酒店	jiǔdiàn	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E9%85%92%E5%BA%97.mp3
+0376	就	jiù	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-jiu4.mp3
+0377	咖啡	kāfēi	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%92%96%E5%95%A1.mp3
+0378	开始	kāishǐ	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%BC%80%E5%A7%8B.mp3
+0379	开学	kāixué	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%BC%80%E5%AD%A6.mp3
+0380	考	kǎo	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-kao3.mp3
+0381	考试	kǎoshì	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%80%83%E8%AF%95.mp3
+0382	可能	kěnéng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%8F%AF%E8%83%BD.mp3
+0383	裤子	kùzi	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%A3%A4%E5%AD%90.mp3
+0384	快	kuài	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-kuai4.mp3
+0385	快乐	kuàilè	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%BF%AB%E4%B9%90.mp3
+0387	篮球	lánqiú	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%AF%AE%E7%90%83.mp3
+0388	累	lèi	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-lei4.mp3
+0389	离	lí	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-li2.mp3
+0390	里面	lǐmiàn	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E9%87%8C%E9%9D%A2.mp3
+0391	楼	lóu	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-lou2.mp3
+0392	路	lù	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-lu4.mp3
+0393	路上	lùshang	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%B7%AF%E4%B8%8A.mp3
+0394	旅游	lǚyóu	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%97%85%E6%B8%B8.mp3
+0397	慢	màn	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-man4.mp3
+0398	没意思	méi yìsi	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%B2%A1%E6%84%8F%E6%80%9D.mp3
+0399	每	měi	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-mei3.mp3
+0400	门	mén	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-men2.mp3
+0401	门口	ménkǒu	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E9%97%A8%E5%8F%A3.mp3
+0403	面	miàn	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-mian4.mp3
+0404	名	míng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ming2.mp3
+0405	拿	ná	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-na2.mp3
+0406	那么	nàme	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E9%82%A3%E4%B9%88.mp3
+0407	那样	nàyàng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E9%82%A3%E6%A0%B7.mp3
+0408	奶茶	nǎichá	AISHELL	https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB0200/SSB02000178.mp3  [奶茶瓜子豆腐乳 • 0.000–0.897 s]
+0409	奶奶	nǎinai	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%A5%B6%E5%A5%B6.mp3
+0410	男孩儿	nánháir	AISHELL	https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB0016/SSB00160405.mp3  [老男孩儿 • 0.540–1.620 s]
+0411	鸟	niǎo	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-niao3.mp3
+0412	女孩儿	nǚháir	AISHELL	https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB0038/SSB00380311.mp3  [奇妙女孩儿 • 0.840–1.820 s]
+0413	旁边	pángbiān	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%97%81%E8%BE%B9.mp3
+0414	跑	pǎo	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-pao3.mp3
+0415	跑步	pǎobù	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%B7%91%E6%AD%A5.mp3
+0416	票	piào	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-piao4.mp3
+0417	妻子	qīzi	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%A6%BB%E5%AD%90.mp3
+0418	起来	qǐlái	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%B5%B7%E6%9D%A5.mp3
+0419	前面	qiánmiàn	AISHELL	https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB0758/SSB07580110.mp3  [次数多的队伍排在前面 • 1.792–2.856 s]
+0420	晴	qíng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-qing2.mp3
+0421	球	qiú	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-qiu2.mp3
+0422	让	ràng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-rang4.mp3
+0423	肉	ròu	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-rou4.mp3
+0424	商场	shāngchǎng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%95%86%E5%9C%BA.mp3
+0425	上来	shànglái	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%B8%8A%E6%9D%A5.mp3
+0426	上面	shàngmiàn	AISHELL	https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB0570/SSB05700064.mp3  [上面除了常用的数字和播放键之外 • 0.000–0.925 s]
+0427	上去	shàngqù	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%B8%8A%E5%8E%BB.mp3
+0428	上网	shàngwǎng	CanonNi	https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-CanonNi-%E4%B8%8A%E7%BD%91.wav
+0429	身体	shēntǐ	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%BA%AB%E4%BD%93.mp3
+0430	生日	shēngrì	AISHELL	https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB0534/SSB05340134.mp3  [我今天生日 • 1.012–1.800 s]
+0431	时	shí	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-shi2.mp3
+0432	事情	shìqing	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%BA%8B%E6%83%85.mp3
+0433	手	shǒu	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-shou3.mp3
+0434	手表	shǒubiǎo	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%89%8B%E8%A1%A8.mp3
+0435	书包	shūbāo	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%B9%A6%E5%8C%85.mp3
+0436	舒服	shūfu	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%88%92%E6%9C%8D.mp3
+0437	送	sòng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-song4.mp3
+0438	虽然	suīrán	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%99%BD%E7%84%B6.mp3
+0439	所以	suǒyǐ	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%89%80%E4%BB%A5.mp3
+0440	疼	téng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-teng2.mp3
+0441	踢	tī	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ti1.mp3
+0442	题	tí	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ti2.mp3
+0443	条	tiáo	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-tiao2.mp3
+0444	跳舞	tiàowǔ	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%B7%B3%E8%88%9E.mp3
+0445	头	tóu	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-tou2.mp3
+0446	外国	wàiguó	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%A4%96%E5%9B%BD.mp3
+0447	外面	wàimiàn	AISHELL	https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB1072/SSB10720356.mp3  [外面所有人都在那里争论 • 0.000–0.573 s]
+0448	完	wán	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-wan2.mp3
+0449	万	wàn	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-wan4.mp3
+0451	往	wǎng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-wang3.mp3
+0452	忘	wàng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-wang4.mp3
+0453	为什么	wèi shénme	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%B8%BA%E4%BB%80%E4%B9%88.mp3
+0454	位	wèi	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-wei4.mp3
+0455	希望	xīwàng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%B8%8C%E6%9C%9B.mp3
+0456	洗	xǐ	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-xi3.mp3
+0458	下来	xiàlái	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%B8%8B%E6%9D%A5.mp3
+0459	下面	xiàmiàn	AISHELL	https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB0919/SSB09190040.mp3  [经常卷缩在绿化带下面 • 2.370–3.514 s]
+0460	下去	xiàqù	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%B8%8B%E5%8E%BB.mp3
+0461	小孩儿	xiǎoháir	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%B0%8F%E5%AD%A9%E5%84%BF.mp3
+0463	笑	xiào	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-xiao4.mp3
+0464	姓	xìng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-xing4.mp3
+0465	姓名	xìngmíng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%A7%93%E5%90%8D.mp3
+0466	颜色	yánsè	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E9%A2%9C%E8%89%B2.mp3
+0467	眼睛	yǎnjing	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%9C%BC%E7%9D%9B.mp3
+0468	药	yào	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-yao4.mp3
+0470	爷爷	yéye	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%88%B7%E7%88%B7.mp3
+0471	一会儿	yíhuìr	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%B8%80%E4%BC%9A%E5%84%BF.mp3
+0472	一起	yìqǐ	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%B8%80%E8%B5%B7.mp3
+0473	已经	yǐjīng	AISHELL	https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB1593/SSB15930293.mp3
+0474	意思	yìsi	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%84%8F%E6%80%9D.mp3
+0475	因为	yīnwèi	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%9B%A0%E4%B8%BA.mp3
+0476	阴	yīn	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-yin1.mp3
+0477	游	yóu	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-you2.mp3
+0478	游泳	yóuyǒng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%B8%B8%E6%B3%B3.mp3
+0479	有时	yǒushí	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%9C%89%E6%97%B6.mp3
+0480	有意思	yǒu yìsi	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%9C%89%E6%84%8F%E6%80%9D.mp3
+0481	右	yòu	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-you4.mp3
+0482	右边	yòubian	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%8F%B3%E8%BE%B9.mp3
+0483	鱼	yú	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-yu2.mp3
+0484	远	yuǎn	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-yuan3.mp3
+0485	运动	yùndòng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%BF%90%E5%8A%A8.mp3
+0486	站	zhàn	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-zhan4.mp3
+0487	丈夫	zhàngfu	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%B8%88%E5%A4%AB.mp3
+0488	这么	zhème	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%BF%99%E4%B9%88.mp3
+0489	这样	zhèyàng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%BF%99%E6%A0%B7.mp3
+0490	着	zhe	Gao	https://www.yojik.eu/audiocollections/detailled/cmn-balm-hsk1/flac/cmn-22ddc428.flac
+0491	正	zhèng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-zheng4.mp3
+0492	周	zhōu	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-zhou1.mp3
+0493	准备	zhǔnbèi	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%87%86%E5%A4%87.mp3
+0494	自己	zìjǐ	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%87%AA%E5%B7%B1.mp3
+0495	走	zǒu	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-zou3.mp3
+0496	走路	zǒulù	AISHELL	https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB0309/SSB03090341.mp3  [哪怕只是在走廊周围走路 • 2.850–3.718 s]
+0497	足球	zúqiú	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%B6%B3%E7%90%83.mp3
+0498	最	zuì	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-zui4.mp3
+0499	左	zuǒ	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-zuo3.mp3
+0500	左边	zuǒbian	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%B7%A6%E8%BE%B9.mp3
+0501	阿姨	āyí	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E9%98%BF%E5%A7%A8.mp3
+0502	矮	ǎi	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ai3.mp3
+0503	爱人	àiren	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%88%B1%E4%BA%BA.mp3
+0504	安静	ānjìng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%AE%89%E9%9D%99.mp3
+0505	安全	ānquán	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%AE%89%E5%85%A8.mp3
+0506	把	bǎ	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ba3.mp3
+0507	班级	bānjí	Congcong	https://www.yojik.eu/audiocollections/detailled/cmn-balm-congcong/flac/cmn-cc01da5e.flac
+0508	搬	bān	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ban1.mp3
+0509	搬家	bānjiā	AISHELL	https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB1872/SSB18720164.mp3  [如果持续负利率使得储蓄搬家 • 3.154–4.260 s]
+0510	办	bàn	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ban4.mp3
+0511	办法	bànfǎ	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%8A%9E%E6%B3%95.mp3
+0512	办公室	bàngōngshì	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%8A%9E%E5%85%AC%E5%AE%A4.mp3
+0513	半天	bàntiān	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%8D%8A%E5%A4%A9.mp3
+0514	帮助	bāngzhù	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%B8%AE%E5%8A%A9.mp3
+0515	饱	bǎo	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-bao3.mp3
+0516	报纸	bàozhǐ	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%8A%A5%E7%BA%B8.mp3
+0517	北	běi	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-bei3.mp3
+0518	北方	běifāng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%8C%97%E6%96%B9.mp3
+0519	被	bèi	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-bei4.mp3
+0520	比较	bǐjiào	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%AF%94%E8%BE%83.mp3
+0521	比如	bǐrú	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%AF%94%E5%A6%82.mp3
+0522	比赛	bǐsài	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%AF%94%E8%B5%9B.mp3
+0523	笔记	bǐjì	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%AC%94%E8%AE%B0.mp3
+0524	笔记本	bǐjìběn	AISHELL	https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB1115/SSB11150370.mp3  [二手笔记本 • 0.582–1.416 s]
+0525	必须	bìxū	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%BF%85%E9%A1%BB.mp3
+0526	变	biàn	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-bian4.mp3
+0527	变成	biànchéng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%8F%98%E6%88%90.mp3
+0528	变化	biànhuà	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%8F%98%E5%8C%96.mp3
+0529	遍	biàn	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-bian4.mp3
+0530	表演	biǎoyǎn	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%A1%A8%E6%BC%94.mp3
+0531	别的	biéde	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%88%AB%E7%9A%84.mp3
+0532	别人	biérén	AISHELL	https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB1302/SSB13020314.mp3
+0533	宾馆	bīnguǎn	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%AE%BE%E9%A6%86.mp3
+0534	冰	bīng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-bing1.mp3
+0536	冰箱	bīngxiāng	Congcong	https://www.yojik.eu/audiocollections/detailled/cmn-balm-congcong/flac/cmn-f4d0f462.flac
+0537	病人	bìngrén	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%97%85%E4%BA%BA.mp3
+0538	不但	búdàn	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%B8%8D%E4%BD%86.mp3
+0539	不见	bújiàn	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%B8%8D%E8%A7%81.mp3
+0540	不久	bùjiǔ	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%B8%8D%E4%B9%85.mp3
+0541	不同	bù tóng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%B8%8D%E5%90%8C.mp3
+0542	不行	bùxíng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%B8%8D%E8%A1%8C.mp3
+0543	不用	búyòng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%B8%8D%E7%94%A8.mp3
+0544	才	cái	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-cai2.mp3
+0545	菜单	càidān	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%8F%9C%E5%8D%95.mp3
+0546	参加	cānjiā	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%8F%82%E5%8A%A0.mp3
+0547	草	cǎo	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-cao3.mp3
+0548	草地	cǎodì	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%8D%89%E5%9C%B0.mp3
+0549	层	céng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ceng2.mp3
+0550	查	chá	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-cha2.mp3
+0551	差	chà	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-cha4.mp3
+0552	差不多	chàbuduō	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%B7%AE%E4%B8%8D%E5%A4%9A.mp3
+0553	尝	cháng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-chang2.mp3
+0554	常	cháng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-chang2.mp3
+0555	常常	chángcháng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%B8%B8%E5%B8%B8.mp3
+0556	常见	cháng jiàn	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%B8%B8%E8%A7%81.mp3
+0557	常用	cháng yòng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%B8%B8%E7%94%A8.mp3
+0558	衬衫	chènshān	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%A1%AC%E8%A1%AB.mp3
+0559	成绩	chéngjì	AISHELL	https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB0435/SSB04350322.mp3  [值得大加表扬的成绩 • 1.977–2.910 s]
+0560	城市	chéngshì	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%9F%8E%E5%B8%82.mp3
+0561	迟到	chídào	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%BF%9F%E5%88%B0.mp3
+0562	出发	chūfā	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%87%BA%E5%8F%91.mp3
+0563	出生	chūshēng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%87%BA%E7%94%9F.mp3
+0564	出院	chūyuàn	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%87%BA%E9%99%A2.mp3
+0565	初中	chūzhōng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%88%9D%E4%B8%AD.mp3
+0566	除了	chúle	AISHELL	https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB0435/SSB04350317.mp3  [除了遭受痛苦 • 0.230–0.816 s]
+0567	船	chuán	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-chuan2.mp3
+0568	春天	chūntiān	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%98%A5%E5%A4%A9.mp3
+0569	词典	cídiǎn	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%AF%8D%E5%85%B8.mp3
+0571	打扫	dǎsǎo	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%89%93%E6%89%AB.mp3
+0572	打算	dǎsuàn	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%89%93%E7%AE%97.mp3
+0573	大概	dàgài	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%A4%A7%E6%A6%82.mp3
+0574	大人	dàren	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%A4%A7%E4%BA%BA.mp3
+0575	大小	dàxiǎo	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%A4%A7%E5%B0%8F.mp3
+0577	大衣	dàyī	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%A4%A7%E8%A1%A3.mp3
+0578	带	dài	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-dai4.mp3
+0579	担心	dānxīn	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%8B%85%E5%BF%83.mp3
+0580	蛋糕	dàngāo	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%9B%8B%E7%B3%95.mp3
+0581	当然	dāngrán	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%BD%93%E7%84%B6.mp3
+0582	到处	dàochù	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%88%B0%E5%A4%84.mp3
+0583	得	dé	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-de2.mp3
+0584	得到	dédào	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%BE%97%E5%88%B0.mp3
+0587	得	děi	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-dei3.mp3
+0588	灯	dēng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-deng1.mp3
+0589	地	dì	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-di4.mp3
+0590	地点	dìdiǎn	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%9C%B0%E7%82%B9.mp3
+0591	地方	dìfang	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%9C%B0%E6%96%B9.mp3
+0592	地图	dìtú	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%9C%B0%E5%9B%BE.mp3
+0593	电	diàn	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-dian4.mp3
+0594	电梯	diàntī	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%94%B5%E6%A2%AF.mp3
+0596	丢	diū	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-diu1.mp3
+0597	东	dōng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-dong1.mp3
+0598	东北	dōngběi	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%B8%9C%E5%8C%97.mp3
+0599	东方	dōngfāng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%B8%9C%E6%96%B9.mp3
+0600	东南	dōngnán	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%B8%9C%E5%8D%97.mp3
+0601	冬天	dōngtiān	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%86%AC%E5%A4%A9.mp3
+0602	懂得	dǒngde	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%87%82%E5%BE%97.mp3
+0603	动物	dòngwù	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%8A%A8%E7%89%A9.mp3
+0604	动物园	dòngwùyuán	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%8A%A8%E7%89%A9%E5%9B%AD.mp3
+0605	短	duǎn	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-duan3.mp3
+0607	段	duàn	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-duan4.mp3
+0608	锻炼	duànliàn	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E9%94%BB%E7%82%BC.mp3
+0609	对话	duìhuà	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%AF%B9%E8%AF%9D.mp3
+0610	饿	è	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-e4.mp3
+0611	而且	érqiě	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%80%8C%E4%B8%94.mp3
+0612	耳朵	ěrduo	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%80%B3%E6%9C%B5.mp3
+0614	发	fā	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-fa1.mp3
+0615	发烧	fāshāo	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%8F%91%E7%83%A7.mp3
+0616	发生	fāshēng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%8F%91%E7%94%9F.mp3
+0617	发现	fāxiàn	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%8F%91%E7%8E%B0.mp3
+0618	发展	fāzhǎn	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%8F%91%E5%B1%95.mp3
+0619	方便	fāngbiàn	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%96%B9%E4%BE%BF.mp3
+0620	方便面	fāngbiànmiàn	AISHELL	https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB0133/SSB01330005.mp3  [已经饿的不行的他一口气吃了五桶方便面 • 3.735–4.800 s]
+0621	方法	fāngfǎ	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%96%B9%E6%B3%95.mp3
+0622	方向	fāngxiàng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%96%B9%E5%90%91.mp3
+0623	房子	fángzi	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%88%BF%E5%AD%90.mp3
+0624	放	fàng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-fang4.mp3
+0625	放假	fàngjià	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%94%BE%E5%81%87.mp3
+0626	放心	fàngxīn	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%94%BE%E5%BF%83.mp3
+0627	放学	fàngxué	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%94%BE%E5%AD%A6.mp3
+0628	分开	fēnkāi	AISHELL	https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB0316/SSB03160061.mp3  [分开不一定分手 • 0.000–0.858 s]
+0629	风	fēng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-feng1.mp3
+0630	封	fēng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-feng1.mp3
+0631	夫妻	fūqī	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%A4%AB%E5%A6%BB.mp3
+0632	服务	fúwù	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%9C%8D%E5%8A%A1.mp3
+0633	附近	fùjìn	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E9%99%84%E8%BF%91.mp3
+0634	复习	fùxí	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%A4%8D%E4%B9%A0.mp3
+0635	该	gāi	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-gai1.mp3
+0636	干净	gānjìng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%B9%B2%E5%87%80.mp3
+0637	感到	gǎndào	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%84%9F%E5%88%B0.mp3
+0638	感冒	gǎnmào	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%84%9F%E5%86%92.mp3
+0639	感兴趣	gǎn xìngqù	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%84%9F%E5%85%B4%E8%B6%A3.mp3
+0640	干	gàn	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-gan4.mp3
+0641	刚	gāng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-gang1.mp3
+0642	刚才	gāngcái	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%88%9A%E6%89%8D.mp3
+0643	刚刚	gānggāng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%88%9A%E5%88%9A.mp3
+0645	根据	gēnjù	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%A0%B9%E6%8D%AE.mp3
+0646	更	gèng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-geng4.mp3
+0647	工作日	gōngzuòrì	AISHELL	https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB0012/SSB00120356.mp3  [二零一五连首个工作日 • 2.042–3.140 s]
+0648	公斤	gōngjīn	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%85%AC%E6%96%A4.mp3
+0649	公园	gōngyuán	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%85%AC%E5%9B%AD.mp3
+0650	故事	gùshi	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%95%85%E4%BA%8B.mp3
+0651	刮	guā	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-gua1.mp3
+0652	关	guān	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-guan1.mp3
+0653	关机	guānjī	AISHELL	https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB0018/SSB00180299.mp3
+0654	关系	guānxì	AISHELL	https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB0380/SSB03800451.mp3  [利用你的关系 • 1.032–2.088 s]
+0655	关心	guānxīn	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%85%B3%E5%BF%83.mp3
+0656	关于	guānyú	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%85%B3%E4%BA%8E.mp3
+0657	关注	guānzhù	AISHELL	https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB0711/SSB07110503.mp3  [首相很关注 • 0.949–1.872 s]
+0658	国家	guójiā	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%9B%BD%E5%AE%B6.mp3
+0660	过去	guòqù	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%BF%87%E5%8E%BB.mp3
+0661	海	hǎi	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-hai3.mp3
+0662	害怕	hàipà	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%AE%B3%E6%80%95.mp3
+0663	好多	hǎoduō	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%A5%BD%E5%A4%9A.mp3
+0664	好久	hǎojiǔ	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%A5%BD%E4%B9%85.mp3
+0665	好像	hǎoxiàng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%A5%BD%E5%83%8F.mp3
+0666	号码	hàomǎ	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%8F%B7%E7%A0%81.mp3
+0667	合适	héshì	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%90%88%E9%80%82.mp3
+0668	河	hé	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-he2.mp3
+0669	黑板	hēibǎn	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E9%BB%91%E6%9D%BF.mp3
+0670	红绿灯	hóng-lǜdēng	AISHELL	https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB0395/SSB03950419.mp3
+0671	后来	hòulái	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%90%8E%E6%9D%A5.mp3
+0672	后年	hòunián	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%90%8E%E5%B9%B4.mp3
+0673	后天	hòutiān	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%90%8E%E5%A4%A9.mp3
+0674	护照	hùzhào	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%8A%A4%E7%85%A7.mp3
+0675	花园	huāyuán	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%8A%B1%E5%9B%AD.mp3
+0676	画家	huàjiā	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%94%BB%E5%AE%B6.mp3
+0677	欢迎	huānyíng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%AC%A2%E8%BF%8E.mp3
+0678	还	huán	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-huan2.mp3
+0679	环境	huánjìng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%8E%AF%E5%A2%83.mp3
+0680	换	huàn	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-huan4.mp3
+0681	黄色	huángsè	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E9%BB%84%E8%89%B2.mp3
+0682	回答	huídá	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%9B%9E%E7%AD%94.mp3
+0683	会	huì	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-hui4.mp3
+0684	会议	huìyì	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%BC%9A%E8%AE%AE.mp3
+0685	或	huò	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-huo4.mp3
+0686	或者	huòzhě	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%88%96%E8%80%85.mp3
+0687	几乎	jīhū	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%87%A0%E4%B9%8E.mp3
+0688	机会	jīhuì	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%9C%BA%E4%BC%9A.mp3
+0689	鸡	jī	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ji1.mp3
+0690	极	jí	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ji2.mp3
+0691	急	jí	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ji2.mp3
+0692	记	jì	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ji4.mp3
+0693	季	jì	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ji4.mp3
+0694	季节	jìjié	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%AD%A3%E8%8A%82.mp3
+0695	加	jiā	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-jia1.mp3
+0696	假期	jiàqī	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%81%87%E6%9C%9F.mp3
+0697	坚持	jiānchí	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%9D%9A%E6%8C%81.mp3
+0698	检查	jiǎnchá	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%A3%80%E6%9F%A5.mp3
+0700	简单	jiǎndān	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%AE%80%E5%8D%95.mp3
+0701	见面	jiànmiàn	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%A7%81%E9%9D%A2.mp3
+0702	健康	jiànkāng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%81%A5%E5%BA%B7.mp3
+0703	讲	jiǎng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-jiang3.mp3
+0704	角	jiǎo	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-jiao3.mp3
+0705	脚	jiǎo	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-jiao3.mp3
+0706	接	jiē	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-jie1.mp3
+0707	街	jiē	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-jie1.mp3
+0708	节	jié	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-jie2.mp3
+0709	节目	jiémù	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%8A%82%E7%9B%AE.mp3
+0710	节日	jiérì	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%8A%82%E6%97%A5.mp3
+0711	结婚	jiéhūn	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%BB%93%E5%A9%9A.mp3
+0712	结束	jiéshù	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%BB%93%E6%9D%9F.mp3
+0713	姐妹	jiěmèi	Congcong	https://www.yojik.eu/audiocollections/detailled/cmn-balm-congcong/flac/cmn-6dc58bbc.flac
+0714	解决	jiějué	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%A7%A3%E5%86%B3.mp3
+0715	借	jiè	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-jie4.mp3
+0716	斤	jīn	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-jin1.mp3
+0717	经过	jīngguò	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%BB%8F%E8%BF%87.mp3
+0718	经理	jīnglǐ	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%BB%8F%E7%90%86.mp3
+0719	久	jiǔ	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-jiu3.mp3
+0720	酒	jiǔ	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-jiu3.mp3
+0721	旧	jiù	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-jiu4.mp3
+0722	句	jù	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-jv4.mp3
+0723	句子	jùzi	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%8F%A5%E5%AD%90.mp3
+0724	决定	juédìng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%86%B3%E5%AE%9A.mp3
+0725	卡	kǎ	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ka3.mp3
+0726	开花	kāihuā	AISHELL	https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB1108/SSB11080429.mp3  [来一首落地开花 • 1.736–2.793 s]
+0727	开会	kāihuì	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%BC%80%E4%BC%9A.mp3
+0728	开机	kāijī	AISHELL	https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB0666/SSB06660260.mp3  [长虹电视开机 • 1.683–2.664 s]
+0729	开心	kāixīn	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%BC%80%E5%BF%83.mp3
+0730	看来	kànlái	AISHELL	https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB0666/SSB06660233.mp3  [在当时看来 • 1.174–2.160 s]
+0731	可	kě	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ke3.mp3
+0732	可爱	kě’ài	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%8F%AF%E7%88%B1.mp3
+0733	可是	kěshì	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%8F%AF%E6%98%AF.mp3
+0734	渴	kě	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ke3.mp3
+0735	刻	kè	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ke4.mp3
+0736	客人	kèrén	AISHELL	https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB0762/SSB07620058.mp3  [我带了位客人 • 1.048–2.112 s]
+0737	课本	kèběn	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%AF%BE%E6%9C%AC.mp3
+0738	课文	kèwén	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%AF%BE%E6%96%87.mp3
+0739	空调	kōngtiáo	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%A9%BA%E8%B0%83.mp3
+0740	哭	kū	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ku1.mp3
+0741	筷子	kuàizi	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%AD%B7%E5%AD%90.mp3
+0742	矿泉水	kuàngquánshuǐ	CanonNi	https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-CanonNi-%E7%9F%BF%E6%B3%89%E6%B0%B4.wav
+0743	来自	láizì	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%9D%A5%E8%87%AA.mp3
+0744	蓝	lán	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-lan2.mp3
+0745	老	lǎo	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-lao3.mp3
+0746	老人	lǎorén	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%80%81%E4%BA%BA.mp3
+0747	离开	líkāi	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%A6%BB%E5%BC%80.mp3
+0748	礼物	lǐwù	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%A4%BC%E7%89%A9.mp3
+0749	历史	lìshǐ	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%8E%86%E5%8F%B2.mp3
+0750	脸	liǎn	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-lian3.mp3
+0751	练	liàn	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-lian4.mp3
+0752	练习	liànxí	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%BB%83%E4%B9%A0.mp3
+0753	凉快	liángkuai	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%87%89%E5%BF%AB.mp3
+0754	辆	liàng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-liang4.mp3
+0755	聊	liáo	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-liao2.mp3
+0756	聊天儿	liáotiānr	AISHELL	https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB0016/SSB00160340.mp3  [你之前说我们都不聊天儿 • 1.710–2.620 s]
+0757	了解	liǎojiě	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%BA%86%E8%A7%A3.mp3
+0758	邻居	línjū	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E9%82%BB%E5%B1%85.mp3
+0759	留学	liúxué	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%95%99%E5%AD%A6.mp3
+0760	留学生	liúxuéshēng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%95%99%E5%AD%A6%E7%94%9F.mp3
+0761	楼梯	lóutī	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%A5%BC%E6%A2%AF.mp3
+0763	路口	lùkǒu	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%B7%AF%E5%8F%A3.mp3
+0764	马	mǎ	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ma3.mp3
+0765	马路	mǎlù	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E9%A9%AC%E8%B7%AF.mp3
+0766	马上	mǎshàng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E9%A9%AC%E4%B8%8A.mp3
+0767	满意	mǎnyì	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%BB%A1%E6%84%8F.mp3
+0768	毛	máo	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-mao2.mp3
+0769	米	mǐ	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-mi3.mp3
+0770	面前	miànqián	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E9%9D%A2%E5%89%8D.mp3
+0771	名单	míngdān	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%90%8D%E5%8D%95.mp3
+0772	名人	míngrén	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%90%8D%E4%BA%BA.mp3
+0773	明白	míngbai	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%98%8E%E7%99%BD.mp3
+0774	男人	nánrén	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%94%B7%E4%BA%BA.mp3
+0776	南	nán	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-nan2.mp3
+0777	南方	nánfāng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%8D%97%E6%96%B9.mp3
+0778	难	nán	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-nan2.mp3
+0779	难过	nánguò	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E9%9A%BE%E8%BF%87.mp3
+0780	难看	nánkàn	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E9%9A%BE%E7%9C%8B.mp3
+0781	难题	nántí	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E9%9A%BE%E9%A2%98.mp3
+0783	年级	niánjí	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%B9%B4%E7%BA%A7.mp3
+0784	年轻	niánqīng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%B9%B4%E8%BD%BB.mp3
+0785	牛	niú	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-niu2.mp3
+0786	努力	nǔlì	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%8A%AA%E5%8A%9B.mp3
+0787	女人	nǚrén	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%A5%B3%E4%BA%BA.mp3
+0789	爬	pá	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-pa2.mp3
+0790	怕	pà	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-pa4.mp3
+0791	拍照	pāizhào	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%8B%8D%E7%85%A7.mp3
+0792	盘子	pánzi	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%9B%98%E5%AD%90.mp3
+0793	胖	pàng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-pang4.mp3
+0794	啤酒	píjiǔ	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%95%A4%E9%85%92.mp3
+0795	平时	píngshí	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%B9%B3%E6%97%B6.mp3
+0796	瓶子	píngzi	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%93%B6%E5%AD%90.mp3
+0797	其实	qíshí	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%85%B6%E5%AE%9E.mp3
+0798	其他	qítā	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%85%B6%E4%BB%96.mp3
+0799	奇怪	qíguài	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%A5%87%E6%80%AA.mp3
+0800	骑	qí	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-qi2.mp3
+0801	起	qǐ	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-qi3.mp3
+0802	起飞	qǐfēi	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%B5%B7%E9%A3%9E.mp3
+0803	汽车	qìchē	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%B1%BD%E8%BD%A6.mp3
+0804	铅笔	qiānbǐ	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E9%93%85%E7%AC%94.mp3
+0805	前年	qiánnián	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%89%8D%E5%B9%B4.mp3
+0806	前天	qiántiān	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%89%8D%E5%A4%A9.mp3
+0807	清楚	qīngchu	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%B8%85%E6%A5%9A.mp3
+0808	请假	qǐngjià	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%AF%B7%E5%81%87.mp3
+0809	请客	qǐngkè	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%AF%B7%E5%AE%A2.mp3
+0810	秋天	qiūtiān	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%A7%8B%E5%A4%A9.mp3
+0811	球场	qiúchǎng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%90%83%E5%9C%BA.mp3
+0812	裙子	qúnzi	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%A3%99%E5%AD%90.mp3
+0813	然后	ránhòu	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%84%B6%E5%90%8E.mp3
+0814	热情	rèqíng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%83%AD%E6%83%85.mp3
+0815	认得	rènde	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%AE%A4%E5%BE%97.mp3
+0816	认为	rènwéi	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%AE%A4%E4%B8%BA.mp3
+0817	认真	rènzhēn	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%AE%A4%E7%9C%9F.mp3
+0818	容易	róngyì	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%AE%B9%E6%98%93.mp3
+0819	如果	rúguǒ	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%A6%82%E6%9E%9C.mp3
+0820	伞	sǎn	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-san3.mp3
+0821	扫	sǎo	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-sao3.mp3
+0822	沙发	shāfā	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%B2%99%E5%8F%91.mp3
+0823	山	shān	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-shan1.mp3
+0824	上衣	shàngyī	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%B8%8A%E8%A1%A3.mp3
+0825	勺子	sháozi	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%8B%BA%E5%AD%90.mp3
+0826	身边	shēnbiān	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%BA%AB%E8%BE%B9.mp3
+0828	生活	shēnghuó	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%94%9F%E6%B4%BB.mp3
+0829	生气	shēngqì	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%94%9F%E6%B0%94.mp3
+0830	声	shēng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-sheng1.mp3
+0831	声音	shēngyīn	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%A3%B0%E9%9F%B3.mp3
+0832	世界	shìjiè	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%B8%96%E7%95%8C.mp3
+0833	市	shì	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-shi4.mp3
+0834	试	shì	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-shi4.mp3
+0835	室	shì	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-shi4.mp3
+0836	收	shōu	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-shou1.mp3
+0838	受	shòu	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-shou4.mp3
+0839	受到	shòudào	CanonNi	https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-CanonNi-%E5%8F%97%E5%88%B0.wav
+0840	瘦	shòu	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-shou4.mp3
+0841	叔叔	shūshu	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%8F%94%E5%8F%94.mp3
+0842	树	shù	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-shu4.mp3
+0843	数学	shùxué	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%95%B0%E5%AD%A6.mp3
+0844	刷	shuā	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-shua1.mp3
+0845	双	shuāng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-shuang1.mp3
+0846	水平	shuǐpíng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%B0%B4%E5%B9%B3.mp3
+0847	司机	sījī	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%8F%B8%E6%9C%BA.mp3
+0848	四季	sìjì	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%9B%9B%E5%AD%A3.mp3
+0849	太阳	tàiyáng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%A4%AA%E9%98%B3.mp3
+0850	糖	táng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-tang2.mp3
+0851	特别	tèbié	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%89%B9%E5%88%AB.mp3
+0852	提高	tígāo	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%8F%90%E9%AB%98.mp3
+0853	体育	tǐyù	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%BD%93%E8%82%B2.mp3
+0854	体育馆	tǐyùguǎn	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%BD%93%E8%82%B2%E9%A6%86.mp3
+0855	甜	tián	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-tian2.mp3
+0856	跳	tiào	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-tiao4.mp3
+0857	听说	tīngshuō	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%90%AC%E8%AF%B4.mp3
+0858	挺	tǐng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ting3.mp3
+0859	同事	tóngshì	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%90%8C%E4%BA%8B.mp3
+0860	同意	tóngyì	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%90%8C%E6%84%8F.mp3
+0861	头发	tóufa	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%A4%B4%E5%8F%91.mp3
+0862	突然	tūrán	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%AA%81%E7%84%B6.mp3
+0863	图书馆	túshūguǎn	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%9B%BE%E4%B9%A6%E9%A6%86.mp3
+0864	腿	tuǐ	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-tui3.mp3
+0865	外地	wàidì	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%A4%96%E5%9C%B0.mp3
+0867	外语	wàiyǔ	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%A4%96%E8%AF%AD.mp3
+0868	完成	wánchéng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%AE%8C%E6%88%90.mp3
+0870	晚会	wǎnhuì	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%99%9A%E4%BC%9A.mp3
+0871	碗	wǎn	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-wan3.mp3
+0872	网球	wǎngqiú	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%BD%91%E7%90%83.mp3
+0874	忘记	wàngjì	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%BF%98%E8%AE%B0.mp3
+0875	卫生间	wèishēngjiān	Congcong	https://www.yojik.eu/audiocollections/detailled/cmn-balm-congcong/flac/cmn-85e11cea.flac
+0876	为	wèi	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-wei4.mp3
+0877	为了	wèile	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%B8%BA%E4%BA%86.mp3
+0878	文化	wénhuà	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%96%87%E5%8C%96.mp3
+0879	屋子	wūzi	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%B1%8B%E5%AD%90.mp3
+0880	西	xī	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-xi1.mp3
+0881	西北	xīběi	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%A5%BF%E5%8C%97.mp3
+0882	西方	xīfāng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%A5%BF%E6%96%B9.mp3
+0883	西瓜	xīguā	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%A5%BF%E7%93%9C.mp3
+0884	西南	xīnán	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%A5%BF%E5%8D%97.mp3
+0885	习惯	xíguàn	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%B9%A0%E6%83%AF.mp3
+0886	洗衣机	xǐyījī	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%B4%97%E8%A1%A3%E6%9C%BA.mp3
+0887	洗澡	xǐzǎo	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%B4%97%E6%BE%A1.mp3
+0888	喜爱	xǐ’ài	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%96%9C%E7%88%B1.mp3
+0889	夏天	xiàtiān	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%A4%8F%E5%A4%A9.mp3
+0890	先	xiān	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-xian1.mp3
+0891	相信	xiāngxìn	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%9B%B8%E4%BF%A1.mp3
+0892	香蕉	xiāngjiāo	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E9%A6%99%E8%95%89.mp3
+0893	箱子	xiāngzi	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%AE%B1%E5%AD%90.mp3
+0894	向	xiàng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-xiang4.mp3
+0896	像	xiàng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-xiang4.mp3
+0897	小区	xiǎoqū	AISHELL	https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB0133/SSB01330167.mp3  [通信小区 • 1.041–2.376 s]
+0898	小心	xiǎoxīn	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%B0%8F%E5%BF%83.mp3
+0899	校园	xiàoyuán	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%A0%A1%E5%9B%AD.mp3
+0900	校长	xiàozhǎng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%A0%A1%E9%95%BF.mp3
+0901	鞋	xié	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-xie2.mp3
+0902	心里	xīnlǐ	AISHELL	https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB0700/SSB07000119.mp3
+0903	新年	xīnnián	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%96%B0%E5%B9%B4.mp3
+0904	新闻	xīnwén	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%96%B0%E9%97%BB.mp3
+0905	新鲜	xīnxiān	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%96%B0%E9%B2%9C.mp3
+0906	信	xìn	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-xin4.mp3
+0907	信用卡	xìnyòngkǎ	AISHELL	https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB1624/SSB16240273.mp3  [信用卡竟然消费了四个六千八百八十八元 • 0.000–0.960 s]
+0908	行	xíng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-xing2.mp3
+0909	行李	xíngli	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%A1%8C%E6%9D%8E.mp3
+0910	兴趣	xìngqù	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%85%B4%E8%B6%A3.mp3
+0912	需要	xūyào	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E9%9C%80%E8%A6%81.mp3
+0913	选	xuǎn	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-xuan3.mp3
+0914	选择	xuǎnzé	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E9%80%89%E6%8B%A9.mp3
+0915	学期	xuéqī	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%AD%A6%E6%9C%9F.mp3
+0916	牙	yá	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ya2.mp3
+0917	牙刷	yáshuā	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%89%99%E5%88%B7.mp3
+0918	羊	yáng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-yang2.mp3
+0919	养	yǎng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-yang3.mp3
+0920	要求	yāoqiú	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%A6%81%E6%B1%82.mp3
+0921	页	yè	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ye4.mp3
+0922	一般	yìbān	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%B8%80%E8%88%AC.mp3
+0923	一边	yìbiān	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%B8%80%E8%BE%B9.mp3
+0924	一定	yídìng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%B8%80%E5%AE%9A.mp3
+0925	一共	yígòng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%B8%80%E5%85%B1.mp3
+0926	一块儿	yíkuàir	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%B8%80%E5%9D%97%E5%84%BF.mp3
+0927	一样	yíyàng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%B8%80%E6%A0%B7.mp3
+0928	一直	yìzhí	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%B8%80%E7%9B%B4.mp3
+0929	以后	yǐhòu	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%BB%A5%E5%90%8E.mp3
+0930	以前	yǐqián	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%BB%A5%E5%89%8D.mp3
+0931	以上	yǐshàng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%BB%A5%E4%B8%8A.mp3
+0932	以外	yǐwài	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%BB%A5%E5%A4%96.mp3
+0933	以为	yǐwéi	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%BB%A5%E4%B8%BA.mp3
+0934	以下	yǐxià	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%BB%A5%E4%B8%8B.mp3
+0935	音乐	yīnyuè	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E9%9F%B3%E4%B9%90.mp3
+0936	银行	yínháng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E9%93%B6%E8%A1%8C.mp3
+0938	饮料	yǐnliào	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E9%A5%AE%E6%96%99.mp3
+0939	应该	yīnggāi	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%BA%94%E8%AF%A5.mp3
+0940	影响	yǐngxiǎng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%BD%B1%E5%93%8D.mp3
+0941	用	yòng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-yong4.mp3
+0944	游客	yóukè	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%B8%B8%E5%AE%A2.mp3
+0945	游戏	yóuxì	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%B8%B8%E6%88%8F.mp3
+0946	有关	yǒuguān	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%9C%89%E5%85%B3.mp3
+0947	有名	yǒumíng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%9C%89%E5%90%8D.mp3
+0948	有用	yǒuyòng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%9C%89%E7%94%A8.mp3
+0949	又	yòu	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-you4.mp3
+0950	羽毛球	yǔmáoqiú	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%BE%BD%E6%AF%9B%E7%90%83.mp3
+0951	雨衣	yǔyī	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E9%9B%A8%E8%A1%A3.mp3
+0952	语言	yǔyán	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%AF%AD%E8%A8%80.mp3
+0953	遇到	yùdào	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E9%81%87%E5%88%B0.mp3
+0954	遇见	yùjiàn	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E9%81%87%E8%A7%81.mp3
+0955	园	yuán	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-yuan2.mp3
+0956	员	yuán	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-yuan2.mp3
+0957	愿意	yuànyì	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%84%BF%E6%84%8F.mp3
+0958	月亮	yuèliang	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%9C%88%E4%BA%AE.mp3
+0959	越	yuè	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-yue4.mp3
+0960	运动会	yùndònghuì	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%BF%90%E5%8A%A8%E4%BC%9A.mp3
+0961	运动员	yùndòngyuán	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%BF%90%E5%8A%A8%E5%91%98.mp3
+0962	咱们	zánmen	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%92%B1%E4%BB%AC.mp3
+0963	脏	zāng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-zang1.mp3
+0964	怎么办	zěnme bàn	AISHELL	https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB1956/SSB19560214.mp3
+0965	怎样	zěnyàng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%80%8E%E6%A0%B7.mp3
+0966	站	zhàn	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-zhan4.mp3
+0967	张	zhāng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-zhang1.mp3
+0968	长	zhǎng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-zhang3.mp3
+0969	着急	zháojí	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%9D%80%E6%80%A5.mp3
+0970	照	zhào	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-zhao4.mp3
+0971	照顾	zhàogù	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%85%A7%E9%A1%BE.mp3
+0972	照片	zhàopiàn	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%85%A7%E7%89%87.mp3
+0973	照相	zhàoxiàng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%85%A7%E7%9B%B8.mp3
+0974	直到	zhídào	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%9B%B4%E5%88%B0.mp3
+0975	只	zhǐ	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-zhi3.mp3
+0976	只能	zhǐ néng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%8F%AA%E8%83%BD.mp3
+0977	只是	zhǐshì	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%8F%AA%E6%98%AF.mp3
+0978	只要	zhǐyào	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%8F%AA%E8%A6%81.mp3
+0979	只有	zhǐyǒu	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%8F%AA%E6%9C%89.mp3
+0980	纸	zhǐ	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-zhi3.mp3
+0981	中	zhōng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-zhong1.mp3
+0982	中间	zhōngjiān	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%B8%AD%E9%97%B4.mp3
+0983	终于	zhōngyú	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%BB%88%E4%BA%8E.mp3
+0984	种	zhǒng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-zhong3.mp3
+0985	重要	zhòngyào	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E9%87%8D%E8%A6%81.mp3
+0986	周末	zhōumò	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%91%A8%E6%9C%AB.mp3
+0987	主要	zhǔyào	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%B8%BB%E8%A6%81.mp3
+0988	住院	zhùyuàn	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%BD%8F%E9%99%A2.mp3
+0989	注意	zhùyì	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%B3%A8%E6%84%8F.mp3
+0990	子	zi	Gao	https://www.yojik.eu/audiocollections/detailled/cmn-balm-hsk1/flac/cmn-edcbcc73.flac  [孩子 • 0.585–1.025 s]
+0991	自行车	zìxíngchē	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%87%AA%E8%A1%8C%E8%BD%A6.mp3
+0992	字典	zìdiǎn	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%AD%97%E5%85%B8.mp3
+0993	总	zǒng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-zong3.mp3
+0994	总是	zǒngshì	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%80%BB%E6%98%AF.mp3
+0995	嘴	zuǐ	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-zui3.mp3
+0996	最好	zuìhǎo	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%9C%80%E5%A5%BD.mp3
+0997	最后	zuìhòu	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%9C%80%E5%90%8E.mp3
+0998	最近	zuìjìn	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%9C%80%E8%BF%91.mp3
+0999	作业	zuòyè	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%BD%9C%E4%B8%9A.mp3
+1000	做客	zuòkè	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%81%9A%E5%AE%A2.mp3
+
+Recorded example sentences
+
+Card	Example sentence	Collection	Source
+0071	今天天气很好。	AISHELL	https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB0354/SSB03540428.mp3
+0210	你听见了吗？	AISHELL	https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB0762/SSB07620036.mp3  [你听见了吗约翰喜欢我的画 • 0.260–1.310 s]
+
+Apache License 2.0 for the AISHELL-3 recordings
+
+
+                                 Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+   1. Definitions.
+
+      "License" shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
+
+      "Licensor" shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+
+      "Legal Entity" shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+      "control" means (i) the power, direct or indirect, to cause the
+      direction or management of such entity, whether by contract or
+      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+      outstanding shares, or (iii) beneficial ownership of such entity.
+
+      "You" (or "Your") shall mean an individual or Legal Entity
+      exercising permissions granted by this License.
+
+      "Source" form shall mean the preferred form for making modifications,
+      including but not limited to software source code, documentation
+      source, and configuration files.
+
+      "Object" form shall mean any form resulting from mechanical
+      transformation or translation of a Source form, including but
+      not limited to compiled object code, generated documentation,
+      and conversions to other media types.
+
+      "Work" shall mean the work of authorship, whether in Source or
+      Object form, made available under the License, as indicated by a
+      copyright notice that is included in or attached to the work
+      (an example is provided in the Appendix below).
+
+      "Derivative Works" shall mean any work, whether in Source or Object
+      form, that is based on (or derived from) the Work and for which the
+      editorial revisions, annotations, elaborations, or other modifications
+      represent, as a whole, an original work of authorship. For the purposes
+      of this License, Derivative Works shall not include works that remain
+      separable from, or merely link (or bind by name) to the interfaces of,
+      the Work and Derivative Works thereof.
+
+      "Contribution" shall mean any work of authorship, including
+      the original version of the Work and any modifications or additions
+      to that Work or Derivative Works thereof, that is intentionally
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      or by an individual or Legal Entity authorized to submit on behalf of
+      the copyright owner. For the purposes of this definition, "submitted"
+      means any form of electronic, verbal, or written communication sent
+      to the Licensor or its representatives, including but not limited to
+      communication on electronic mailing lists, source code control systems,
+      and issue tracking systems that are managed by, or on behalf of, the
+      Licensor for the purpose of discussing and improving the Work, but
+      excluding communication that is conspicuously marked or otherwise
+      designated in writing by the copyright owner as "Not a Contribution."
+
+      "Contributor" shall mean Licensor and any individual or Legal Entity
+      on behalf of whom a Contribution has been received by Licensor and
+      subsequently incorporated within the Work.
+
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      copyright license to reproduce, prepare Derivative Works of,
+      publicly display, publicly perform, sublicense, and distribute the
+      Work and such Derivative Works in Source or Object form.
+
+   3. Grant of Patent License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      (except as stated in this section) patent license to make, have made,
+      use, offer to sell, sell, import, and otherwise transfer the Work,
+      where such license applies only to those patent claims licensable
+      by such Contributor that are necessarily infringed by their
+      Contribution(s) alone or by combination of their Contribution(s)
+      with the Work to which such Contribution(s) was submitted. If You
+      institute patent litigation against any entity (including a
+      cross-claim or counterclaim in a lawsuit) alleging that the Work
+      or a Contribution incorporated within the Work constitutes direct
+      or contributory patent infringement, then any patent licenses
+      granted to You under this License for that Work shall terminate
+      as of the date such litigation is filed.
+
+   4. Redistribution. You may reproduce and distribute copies of the
+      Work or Derivative Works thereof in any medium, with or without
+      modifications, and in Source or Object form, provided that You
+      meet the following conditions:
+
+      (a) You must give any other recipients of the Work or
+          Derivative Works a copy of this License; and
+
+      (b) You must cause any modified files to carry prominent notices
+          stating that You changed the files; and
+
+      (c) You must retain, in the Source form of any Derivative Works
+          that You distribute, all copyright, patent, trademark, and
+          attribution notices from the Source form of the Work,
+          excluding those notices that do not pertain to any part of
+          the Derivative Works; and
+
+      (d) If the Work includes a "NOTICE" text file as part of its
+          distribution, then any Derivative Works that You distribute must
+          include a readable copy of the attribution notices contained
+          within such NOTICE file, excluding those notices that do not
+          pertain to any part of the Derivative Works, in at least one
+          of the following places: within a NOTICE text file distributed
+          as part of the Derivative Works; within the Source form or
+          documentation, if provided along with the Derivative Works; or,
+          within a display generated by the Derivative Works, if and
+          wherever such third-party notices normally appear. The contents
+          of the NOTICE file are for informational purposes only and
+          do not modify the License. You may add Your own attribution
+          notices within Derivative Works that You distribute, alongside
+          or as an addendum to the NOTICE text from the Work, provided
+          that such additional attribution notices cannot be construed
+          as modifying the License.
+
+      You may add Your own copyright statement to Your modifications and
+      may provide additional or different license terms and conditions
+      for use, reproduction, or distribution of Your modifications, or
+      for any such Derivative Works as a whole, provided Your use,
+      reproduction, and distribution of the Work otherwise complies with
+      the conditions stated in this License.
+
+   5. Submission of Contributions. Unless You explicitly state otherwise,
+      any Contribution intentionally submitted for inclusion in the Work
+      by You to the Licensor shall be under the terms and conditions of
+      this License, without any additional terms or conditions.
+      Notwithstanding the above, nothing herein shall supersede or modify
+      the terms of any separate license agreement you may have executed
+      with Licensor regarding such Contributions.
+
+   6. Trademarks. This License does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for reasonable and customary use in describing the
+      origin of the Work and reproducing the content of the NOTICE file.
+
+   7. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work (and each
+      Contributor provides its Contributions) on an "AS IS" BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including, without limitation, any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions under this License.
+
+   8. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law (such as deliberate and grossly
+      negligent acts) or agreed to in writing, shall any Contributor be
+      liable to You for damages, including any direct, indirect, special,
+      incidental, or consequential damages of any character arising as a
+      result of this License or out of the use or inability to use the
+      Work (including but not limited to damages for loss of goodwill,
+      work stoppage, computer failure or malfunction, or any and all
+      other commercial damages or losses), even if such Contributor
+      has been advised of the possibility of such damages.
+
+   9. Accepting Warranty or Additional Liability. While redistributing
+      the Work or Derivative Works thereof, You may choose to offer,
+      and charge a fee for, acceptance of support, warranty, indemnity,
+      or other liability obligations and/or rights consistent with this
+      License. However, in accepting such obligations, You may act only
+      on Your own behalf and on Your sole responsibility, not on behalf
+      of any other Contributor, and only if You agree to indemnify,
+      defend, and hold each Contributor harmless for any liability
+      incurred by, or claims asserted against, such Contributor by reason
+      of your accepting any such warranty or additional liability.
+
+   END OF TERMS AND CONDITIONS
+
+   APPENDIX: How to apply the Apache License to your work.
+
+      To apply the Apache License to your work, attach the following
+      boilerplate notice, with the fields enclosed by brackets "[]"
+      replaced with your own identifying information. (Don't include
+      the brackets!)  The text should be enclosed in the appropriate
+      comment syntax for the file format. We also recommend that a
+      file or class name and description of purpose be included on the
+      same "printed page" as the copyright notice for easier
+      identification within third-party archives.
+
+   Copyright [yyyy] [name of copyright owner]
+
+   Licensed under the Apache License, Version 2.0 (the "License");
+   you may not use this file except in compliance with the License.
+   You may obtain a copy of the License at
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+   Unless required by applicable law or agreed to in writing, software
+   distributed under the License is distributed on an "AS IS" BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   See the License for the specific language governing permissions and
+   limitations under the License.

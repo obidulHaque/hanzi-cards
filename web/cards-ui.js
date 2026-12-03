@@ -59,6 +59,7 @@ function render() {
 
 function selectCard(target) {
   if (!Number.isInteger(target) || target < 0 || target > lastIndex) return;
+  stopPronunciation();
   index = target;
   host?.saveIndex(index);
   render();

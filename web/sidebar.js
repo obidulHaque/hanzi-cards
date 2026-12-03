@@ -87,6 +87,7 @@ function showResults(preferCurrent = false) {
 }
 
 function openSidebar() {
+  stopPronunciation();
   sidebar.hidden = false;
   opener.setAttribute("aria-expanded", "true");
   search.value = "";

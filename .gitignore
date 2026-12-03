@@ -8,3 +8,5 @@ Desktop.ini
 .vs/
 *.user
 *.suo
+__pycache__/
+*.pyc
