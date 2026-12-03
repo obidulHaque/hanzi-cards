@@ -2,11 +2,12 @@
 #import <WebKit/WebKit.h>
 #import <math.h>
 #import "TitleBar.h"
+#import "ResizeGrip.h"
 
 static NSString *const CardKey = @"CurrentCardIndex";
 static NSString *const FrameKey = @"CardWindowFrame";
 static const NSSize InitialSize = {348, 440};
-static const NSSize MinimumSize = {300, 320};
+static const NSSize MinimumSize = {250, 246};
 
 @interface CardApp : NSObject <NSApplicationDelegate, NSWindowDelegate,
                                WKScriptMessageHandler, WKNavigationDelegate>
@@ -14,6 +15,7 @@ static const NSSize MinimumSize = {300, 320};
 @property(nonatomic, strong) WKWebView *webView;
 @property(nonatomic, strong) NSURL *webDirectory;
 @property(nonatomic, strong) CardTitleBar *cardTitleBar;
+@property(nonatomic, strong) CardResizeGrip *resizeGrip;
 @property(nonatomic) BOOL changingFullScreen;
 @property(nonatomic) BOOL minimizeAfterFullScreen;
 @end
@@ -118,18 +120,23 @@ static const NSSize MinimumSize = {300, 320};
     }
 }
 
-- (void)windowWillEnterFullScreen:(NSNotification *)notification { self.changingFullScreen = YES; }
+- (void)windowWillEnterFullScreen:(NSNotification *)notification {
+    self.changingFullScreen = YES;
+    self.resizeGrip.hidden = YES;
+}
 - (void)windowDidEnterFullScreen:(NSNotification *)notification {
     self.changingFullScreen = NO;
     [self.cardTitleBar updateForFullScreen:YES];
 }
 - (void)windowDidFailToEnterFullScreen:(NSWindow *)window {
     [self useFloatingWindowMode];
+    self.resizeGrip.hidden = NO;
     self.changingFullScreen = NO;
 }
 - (void)windowWillExitFullScreen:(NSNotification *)notification { self.changingFullScreen = YES; }
 - (void)windowDidExitFullScreen:(NSNotification *)notification {
     [self useFloatingWindowMode];
+    self.resizeGrip.hidden = NO;
     [self.cardTitleBar updateForFullScreen:NO];
     self.changingFullScreen = NO;
     if (self.minimizeAfterFullScreen) {
@@ -202,6 +209,11 @@ static const NSSize MinimumSize = {300, 320};
     self.webView.navigationDelegate = self;
     self.webView.autoresizingMask = NSViewWidthSizable | NSViewHeightSizable;
     [container addSubview:self.webView];
+    NSRect gripRect = NSMakeRect(NSMaxX(area) - CardResizeGripSize, NSMinY(area),
+                                 CardResizeGripSize, CardResizeGripSize);
+    self.resizeGrip = [[CardResizeGrip alloc] initWithFrame:gripRect];
+    self.resizeGrip.autoresizingMask = NSViewMinXMargin | NSViewMaxYMargin;
+    [container addSubview:self.resizeGrip];
     self.cardTitleBar = [[CardTitleBar alloc] initWithFrame:titleRect];
     self.cardTitleBar.autoresizingMask = NSViewWidthSizable | NSViewMinYMargin;
     [container addSubview:self.cardTitleBar];

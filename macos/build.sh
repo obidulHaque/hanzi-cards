@@ -15,7 +15,7 @@ fi
 mkdir -p "$contents/MacOS" "$contents/Resources/web"
 xcrun --sdk macosx clang -fobjc-arc -Os -mmacosx-version-min=12.0 -arch arm64 -arch x86_64 \
     -Wall -Wextra -Werror -framework Cocoa -framework WebKit \
-    "$macos_dir/HanziCards.m" "$macos_dir/TitleBar.m" -o "$contents/MacOS/HanziCards"
+    "$macos_dir/HanziCards.m" "$macos_dir/TitleBar.m" "$macos_dir/ResizeGrip.m" -o "$contents/MacOS/HanziCards"
 cp "$macos_dir/Info.plist" "$contents/Info.plist"
 cp "$macos_dir/AppIcon.icns" "$contents/Resources/AppIcon.icns"
 rsync -a --delete --exclude '.DS_Store' "$web_dir/" "$contents/Resources/web/"

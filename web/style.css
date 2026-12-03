@@ -242,7 +242,25 @@ button:disabled, #next:disabled { background: #f0f0e8; border-color: #dcdfd3; co
   #example-bn { font-size: 15px; }
   #example-zh { font-size: 17px; }
   nav { padding-inline: 14px; }
-  nav { padding-block: 7px 9px; }
+  nav { padding-block: 7px 11px; }
+}
+
+@media (max-width: 299px) {
+  header { padding-inline: 10px; }
+  .deck-tools { gap: 6px; }
+  #open-sidebar { gap: 4px; padding-inline: 5px; }
+  .deck-name { font-size: 10px; }
+  .counter { gap: 3px; font-size: 12px; }
+  .track { margin-inline: 10px; }
+  .pinyin { min-width: 0; overflow-wrap: anywhere; }
+  .sidebar-panel { width: calc(100% - 15px); }
+  .sidebar-tools { padding: 8px 10px 0; }
+  #level-filters { flex-wrap: wrap; }
+}
+
+@media (min-width: 380px) and (min-height: 420px) {
+  h1 { --cell: clamp(85px, 18vh, 112px); --glyph: clamp(66px, 14vh, 88px); }
+  #meaning { font-size: clamp(23px, 4.7vh, 28px); }
 }
 
 @media (min-width: 720px) and (min-height: 540px) and (orientation: landscape) {

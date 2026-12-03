@@ -13,7 +13,9 @@ Both downloads include the complete deck. The Windows app uses .NET Framework 4.
 
 ## Study
 
-Click **তালিকা** to browse the deck or filter by HSK level. Search by Chinese word, pinyin, Bengali meaning, or card number. Pick a result to jump to that card. Use **←** and **→** to move between cards. Drag the title bar to move the window. The red button closes, yellow minimizes, and green switches between the corner window and full screen.
+Click **তালিকা** to browse the deck or filter by HSK level. Search by Chinese word, pinyin, Bengali meaning, or card number. Pick a result to jump to that card. Use **←** and **→** to move between cards.
+
+Drag the **bottom-right grip** to resize the floating card, or drag any window edge. Drag the title bar to move it. The app remembers the size, position, and selected card when you close it. The red button closes, yellow minimizes, and green switches between the corner window and full screen.
 
 ## Modify the app
 
@@ -27,6 +29,7 @@ Open this folder in your code editor. To preview a change to the cards or interf
 | Next, previous, keyboard navigation, and card display | [web/cards-ui.js](web/cards-ui.js) |
 | Sidebar, search, and HSK filters | [web/sidebar.js](web/sidebar.js) |
 | Mac window behavior and traffic-light controls | [macos/HanziCards.m](macos/HanziCards.m) and [macos/TitleBar.m](macos/TitleBar.m) |
+| Mac corner resize grip | [macos/ResizeGrip.m](macos/ResizeGrip.m) |
 | Windows window behavior and traffic-light controls | [windows/HanziCards.cs](windows/HanziCards.cs) and [windows/Window.xaml](windows/Window.xaml) |
 
 For example, to correct a translation, find the card's `id` in `web/cards.js` and edit its `meaning`. Both desktop builds use this file. Keep the card order when editing translations so saved positions still refer to the same words.
