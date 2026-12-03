@@ -60,6 +60,27 @@ header {
 .track { margin: 0 20px; background: #e4e5d9; border-radius: 4px; overflow: hidden; }
 #progress { height: 100%; width: 100%; transform-origin: left; background: #6d8973; }
 main { overflow: auto; overscroll-behavior: contain; }
+
+/* A narrow visible thumb sits inside a wider draggable area. */
+:is(main, #card-list)::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+:is(main, #card-list)::-webkit-scrollbar-track,
+:is(main, #card-list)::-webkit-scrollbar-corner {
+  background: transparent;
+}
+:is(main, #card-list)::-webkit-scrollbar-thumb {
+  min-height: 24px;
+  border: 3px solid transparent;
+  border-radius: 10px;
+  background: #819286 padding-box;
+}
+:is(main, #card-list)::-webkit-scrollbar-thumb:hover {
+  border-width: 2px;
+  background-color: #506b5c;
+}
+
 article {
   min-height: 100%;
   width: 100%;
@@ -239,6 +260,9 @@ button:disabled, #next:disabled { background: #f0f0e8; border-color: #dcdfd3; co
   .entry h1 { --cell: 48px; --glyph: 38px; }
   .entry h1.count-3, .entry h1.count-4 { --cell: 32px; --glyph: 27px; }
   .example, .compact .example { padding: 7px 12px; }
+  .compact article { gap: 5px; padding-block: 5px 2px; }
+  .compact .example { padding-block: 5px; }
+  .compact #example-label { margin-bottom: 2px; }
   #example-bn { font-size: 15px; }
   #example-zh { font-size: 17px; }
   nav { padding-inline: 14px; }
