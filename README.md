@@ -6,8 +6,8 @@ A floating Chinese flashcard app for Bengali speakers. Study 1,000 HSK words wit
 
 | Platform | Download | How to open |
 | --- | --- | --- |
-| macOS 12 or later · Intel and Apple Silicon | **[Download for Mac (.zip)](downloads/Hanzi-Cards-Mac.zip?raw=true)** | Unzip, drag **Hanzi Cards.app** into **Applications**, and open it. |
-| Windows 10 or 11 | **[Download for Windows (.zip)](downloads/Hanzi-Cards-Windows.zip?raw=true)** | Choose **Extract All**, open the extracted folder, and double-click **Hanzi Cards.exe**. Keep the folder together. |
+| macOS 12 or later · Intel and Apple Silicon | **[Download for Mac (.zip)](https://raw.githubusercontent.com/obidulHaque/hanzi-cards/main/downloads/Hanzi-Cards-Mac.zip)** | Unzip, drag **Hanzi Cards.app** into **Applications**, and open it. |
+| Windows 10 or 11 | **[Download for Windows (.zip)](https://raw.githubusercontent.com/obidulHaque/hanzi-cards/main/downloads/Hanzi-Cards-Windows.zip)** | Choose **Extract All**, open the extracted folder, and double-click **Hanzi Cards.exe**. Keep the folder together. |
 
 Both downloads include the complete deck. The Windows app uses .NET Framework 4.8 or later and Microsoft Edge WebView2 Runtime. The included **Read Me.txt** has the setup links.
 
