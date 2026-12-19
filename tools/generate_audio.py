@@ -33,6 +33,9 @@ PUNCTUATION = {"。": ".", "！": "!", "？": "?", "，": ","}
 # A small phrase break makes the request clear. The isolated 请 keeps its
 # third tone. The greeting uses a gentle falling ending.
 SENTENCE_PROSODY = {
+    # Keep 点 and 外卖 distinct in this frequently misheard sentence.
+    ("jin1", "tian1", "wo3", "men5", "dian3", "wai4", "mai4", "ba5", "。"):
+        ("jin1", "tian1", "wo3", "men5", "dian3", "，", "wai4", "mai4", "ba5", "。"),
     ("qing2", "da3", "kai1", "deng1", "。"): ("qing3", "，", "da3", "kai1", "deng1", "。"),
     ("qing2", "wang3", "nan2", "zou3", "。"): ("qing3", "，", "wang3", "nan2", "zou3", "。"),
     ("a1", "yi2", "，", "nin2", "hao3", "！"): ("a1", "yi2", "，", "nin2", "hao3", "。"),
