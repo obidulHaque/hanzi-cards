@@ -130,10 +130,17 @@
       "sha256": "d06706267b12c3fbff0e740725b40afa8dcfc46dc44725379e2b403f0383bf79"
     },
     "21": {
-      "path": "64k/syllabs/cmn-chi1.mp3",
+      "path": "aishell3/SSB06860349.mp3",
       "word": "吃",
       "pinyin": "chī",
-      "sha256": "aeea5db8ed8383c8fdc70e063b21161950aa071591dd81c7d9445c2da355e231"
+      "sha256": "e45e303b15c7752a574419a2792806527928c07a8e2d2739e6c9b93aa4edd69e",
+      "url": "https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB0686/SSB06860349.mp3",
+      "source_pinyin": "ni3 zhen1 de1 bu4 chi1 ma5",
+      "source_text": "你真的不吃吗",
+      "speaker": "SSB0686",
+      "recording_id": "SSB06860349",
+      "start_seconds": 0.7,
+      "end_seconds": 0.92
     },
     "22": {
       "word": "出租车",
@@ -604,10 +611,17 @@
       "sha256": "a0f38628eff85cdee624069935ece26bb5ef05c032fb759487e44d939b90fd4c"
     },
     "97": {
-      "path": "64k/syllabs/cmn-kai1.mp3",
+      "path": "aishell3/SSB18280343.mp3",
       "word": "开",
       "pinyin": "kāi",
-      "sha256": "2761e0bdeb9efa6871181e2ecdf2519a9e8e3b4870cc5ec9d03f201b750d6434"
+      "sha256": "13041638a174321b3317edeb19e6c28274bbaeae56433cd08f9ca752d3fbc72e",
+      "url": "https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB1828/SSB18280343.mp3",
+      "source_pinyin": "fang4 kai1",
+      "source_text": "放开",
+      "speaker": "SSB1828",
+      "recording_id": "SSB18280343",
+      "start_seconds": 0.68,
+      "end_seconds": 0.96
     },
     "98": {
       "word": "开车",
@@ -728,10 +742,17 @@
       "sha256": "f210f267f27a8ef835629894cbdf816b970ffcee32daa4fdbcebded93047bea2"
     },
     "117": {
-      "path": "64k/syllabs/cmn-mai4.mp3",
+      "path": "aishell3/SSB13660229.mp3",
       "word": "卖",
       "pinyin": "mài",
-      "sha256": "67d2bb2f312d05e99da960f096c20e35caec31d0fc3dc63cfd65b41a5ba2fd65"
+      "sha256": "fe2b6fa574030df2f4b60922f420c7ae4ac6b3172161f337324d292c3295a94f",
+      "url": "https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB1366/SSB13660229.mp3",
+      "source_pinyin": "mai4 huo3 chai2 de5 xiao3 nv3 hai2",
+      "source_text": "卖火柴的小女孩",
+      "speaker": "SSB1366",
+      "recording_id": "SSB13660229",
+      "start_seconds": 0.5,
+      "end_seconds": 0.84
     },
     "118": {
       "path": "64k/syllabs/cmn-mang2.mp3",
@@ -843,10 +864,17 @@
       "sha256": "94b05c89690418b0953c22af1a7aa05cc79e21df3a0cf1d96ee1ff14d05c6439"
     },
     "136": {
-      "path": "64k/syllabs/cmn-na4.mp3",
+      "path": "aishell3/SSB18280475.mp3",
       "word": "那",
       "pinyin": "nà",
-      "sha256": "0d9459c1b75274e3ee29876f7229c3fabcb32d650435c055b2ab63e9706dff77"
+      "sha256": "49e3bcb47aba2076d7433edbdde4c5e674ee8718712d5f02b1db7e489a1fbef8",
+      "url": "https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB1828/SSB18280475.mp3",
+      "source_pinyin": "na4 zi1 wei4",
+      "source_text": "那滋味",
+      "speaker": "SSB1828",
+      "recording_id": "SSB18280475",
+      "start_seconds": 0.44,
+      "end_seconds": 0.84
     },
     "137": {
       "path": "96k/hsk/cmn-那边.mp3",
@@ -885,10 +913,17 @@
       "sha256": "fba0e0abd6de82269c9d78e447c8f73eb987a7a23f4ef9c356f82c20997e3858"
     },
     "144": {
-      "path": "96k/hsk/cmn-呢.mp3",
+      "path": "aishell3/SSB12740095.mp3",
       "word": "呢",
       "pinyin": "ne",
-      "sha256": "6fc5649c0edb87cc14bbb1655dbbc96d0f439d43a7b0dec1f451fbf6ac1a25ee"
+      "sha256": "7d542614add40bdf717941353fa6913c48a5345de3efad341389a04aa0992cf2",
+      "url": "https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB1274/SSB12740095.mp3",
+      "source_pinyin": "ne1",
+      "source_text": "呢",
+      "speaker": "SSB1274",
+      "recording_id": "SSB12740095",
+      "start_seconds": 0,
+      "end_seconds": 1.152
     },
     "145": {
       "path": "64k/syllabs/cmn-neng2.mp3",

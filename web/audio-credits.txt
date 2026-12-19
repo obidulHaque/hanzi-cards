@@ -85,7 +85,7 @@ Card	Word	Pinyin	Collection	Source
 0018	唱	chàng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-chang4.mp3
 0019	超市	chāoshì	AISHELL	https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB1055/SSB10550493.mp3  [红星超市 • 1.178–2.304 s]
 0020	车	chē	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-che1.mp3
-0021	吃	chī	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-chi1.mp3
+0021	吃	chī	AISHELL	https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB0686/SSB06860349.mp3
 0022	出租车	chūzūchē	Congcong	https://www.yojik.eu/audiocollections/detailled/cmn-balm-congcong/flac/cmn-ae198259.flac
 0023	穿	chuān	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-chuan1.mp3
 0024	打电话	dǎ diànhuà	Congcong	https://www.yojik.eu/audiocollections/detailled/cmn-balm-congcong/flac/cmn-38cac41a.flac
@@ -161,7 +161,7 @@ Card	Word	Pinyin	Collection	Source
 0094	今天	jīntiān	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%BB%8A%E5%A4%A9.mp3
 0095	九	jiǔ	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-jiu3.mp3
 0096	觉得	juéde	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E8%A7%89%E5%BE%97.mp3
-0097	开	kāi	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-kai1.mp3
+0097	开	kāi	AISHELL	https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB1828/SSB18280343.mp3
 0098	开车	kāichē	Congcong	https://www.yojik.eu/audiocollections/detailled/cmn-balm-congcong/flac/cmn-060a2f8c.flac
 0099	看	kàn	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-kan4.mp3
 0100	看病	kànbìng	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E7%9C%8B%E7%97%85.mp3
@@ -181,7 +181,7 @@ Card	Word	Pinyin	Collection	Source
 0114	妈妈	māma	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%A6%88%E5%A6%88.mp3
 0115	吗	ma	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%90%97.mp3
 0116	买	mǎi	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-mai3.mp3
-0117	卖	mài	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-mai4.mp3
+0117	卖	mài	AISHELL	https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB1366/SSB13660229.mp3
 0118	忙	máng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-mang2.mp3
 0119	猫	māo	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-mao1.mp3
 0120	没关系	méi guānxi	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E6%B2%A1%E5%85%B3%E7%B3%BB.mp3
@@ -199,13 +199,13 @@ Card	Word	Pinyin	Collection	Source
 0133	哪里	nǎlǐ	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%93%AA%E9%87%8C.mp3
 0134	哪儿	nǎr	CanonNi	https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-CanonNi-%E5%93%AA%E5%84%BF.wav
 0135	哪些	nǎxiē	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%93%AA%E4%BA%9B.mp3
-0136	那	nà	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-na4.mp3
+0136	那	nà	AISHELL	https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB1828/SSB18280475.mp3
 0137	那边	nàbiān	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E9%82%A3%E8%BE%B9.mp3
 0138	那个	nàge	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E9%82%A3%E4%B8%AA.mp3
 0140	那儿	nàr	AISHELL	https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB0710/SSB07100266.mp3  [他们在那儿 • 0.912–1.400 s]
 0141	那些	nàxiē	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E9%82%A3%E4%BA%9B.mp3
 0142	男	nán	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-nan2.mp3
-0144	呢	ne	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%91%A2.mp3
+0144	呢	ne	AISHELL	https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB1274/SSB12740095.mp3
 0145	能	néng	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-neng2.mp3
 0146	你	nǐ	Wang	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/syllabs/cmn-ni3.mp3
 0147	你好	nǐ hǎo	Congcong	https://www.yojik.eu/audiocollections/detailled/cmn-balm-congcong/flac/cmn-50a2b841.flac
