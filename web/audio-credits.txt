@@ -1,11 +1,13 @@
 Hanzi Cards pronunciation credits
 
-The app includes human recordings for 956 headwords and 2 example sentences.
+The app includes human recordings for 956 headwords.
 The indexes below identify each card, its text, and the recording source.
 The normal and slow buttons play the same recording. The app slows playback
-to 75% while preserving pitch. The remaining 44 headwords and 998
-example sentences use the MeloTTS-Chinese synthetic Mandarin voice from
-MyShell.ai, https://huggingface.co/myshell-ai/MeloTTS-Chinese .
+to 75% while preserving pitch. The remaining 44 headwords use the
+MeloTTS-Chinese synthetic Mandarin voice from MyShell.ai,
+https://huggingface.co/myshell-ai/MeloTTS-Chinese . All 1000 example sentences
+use Google Translate's zh-CN Mandarin voice, generated directly from each
+Chinese sentence so the audio follows the displayed text.
 
 Recording credits and licenses
 
@@ -39,7 +41,7 @@ Shtooka Project. Copyright © 2010 Association Shtooka. CC BY 3.0 United States,
 https://creativecommons.org/licenses/by/3.0/us/ . The original description is at
 https://www.yojik.eu/audiocollections/detailled/cmn-balm-congcong/readme.txt .
 
-AISHELL • 47 headwords and 2 recorded examples. AISHELL-3, Beijing Shell Shell Technology Co., Ltd.
+AISHELL • 47 headwords. AISHELL-3, Beijing Shell Shell Technology Co., Ltd.
 The original corpus is available from https://www.openslr.org/93/ . The linked
 source recordings were converted from WAV to mono 24 kHz, 48 kbps MP3 by the
 mandarin-sentence-audio project. Each source recording ID includes its speaker
@@ -1022,11 +1024,10 @@ Card	Word	Pinyin	Collection	Source
 0999	作业	zuòyè	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E4%BD%9C%E4%B8%9A.mp3
 1000	做客	zuòkè	Tan	https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/96k/hsk/cmn-%E5%81%9A%E5%AE%A2.mp3
 
-Recorded example sentences
+Example sentence audio
 
-Card	Example sentence	Collection	Source
-0071	今天天气很好。	AISHELL	https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB0354/SSB03540428.mp3
-0210	你听见了吗？	AISHELL	https://raw.githubusercontent.com/fbngrm/mandarin-sentence-audio/d5517c95830785e077c2fc10e6587f425066da9a/audio/aishell3/SSB0762/SSB07620036.mp3  [你听见了吗约翰喜欢我的画 • 0.260–1.310 s]
+All example sentence clips are generated from the Chinese text with Google
+Translate's zh-CN Mandarin voice. The source text is stored in `web/cards.js`.
 
 Apache License 2.0 for the AISHELL-3 recordings
 
