@@ -17,7 +17,7 @@ Both downloads include the complete deck. The Windows app uses .NET Framework 4.
 
 Click **তালিকা** to browse the deck or filter by HSK level. Press **⌘K** on Mac or **Ctrl+K** on Windows to focus the search. Search by Chinese word, pinyin, Bengali meaning, or card number. Pick a result to jump to that card. Use **←** and **→** to move between cards.
 
-Each word and example sentence has two listening buttons. Press the **speaker (1×)** to hear Mandarin at normal speed, or the **turtle (¾×)** to hear the same voice slowly with its pitch preserved. Click the playing button to stop. All 2,000 clips are included for offline listening. You can hear native Mandarin speakers on 956 headwords and on the example sentences for cards 71 and 210. The remaining clips use a synthesized Mandarin voice that follows the card’s pinyin. [Recording credits and licenses](web/audio-credits.txt)
+Each word and example sentence has two listening buttons. Press the **speaker (1×)** to hear Mandarin at normal speed, or the **turtle (¾×)** to hear the same voice slowly with its pitch preserved. Click the playing button to stop. All 2,000 clips are included for offline listening. You can hear native Mandarin speakers on 956 headwords. The 1,000 example sentences use Google Translate’s zh-CN Mandarin voice, generated directly from each Chinese sentence. [Recording credits and licenses](web/audio-credits.txt)
 
 Drag the **bottom-right grip** to resize the floating card, or drag any window edge. Drag the title bar to move it. The app remembers the size, position, and selected card when you close it. The red button closes, yellow minimizes, and green switches between the corner window and full screen.
 
