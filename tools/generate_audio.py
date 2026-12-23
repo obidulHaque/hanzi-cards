@@ -232,11 +232,12 @@ def main():
     args.output.mkdir(parents=True, exist_ok=True)
     raw = (ROOT / "web" / "cards.js").read_text(encoding="utf-8")
     cards = json.loads(raw.split("=", 1)[1].strip().removesuffix(";"))
+    cards = [card for card in cards if card["level"] <= 3]
     if args.ids:
         wanted = set(args.ids)
         cards = [card for card in cards if card["id"] in wanted]
         if len(cards) != len(wanted):
-            parser.error("Requested card ID not found")
+            parser.error("Requested card ID is outside HSK 1–3. Use generate_google_sentence_audio.py for HSK 4.")
     if args.jobs < 1:
         parser.error("--jobs must be at least 1")
     if args.plan:

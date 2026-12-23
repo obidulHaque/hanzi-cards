@@ -21,8 +21,8 @@ using Rectangle = System.Drawing.Rectangle;
 [assembly: AssemblyTitle("Hanzi Cards")]
 [assembly: AssemblyProduct("Hanzi Cards")]
 [assembly: AssemblyDescription("Chinese flashcards with pinyin and Bengali examples")]
-[assembly: AssemblyVersion("1.4.1.0")]
-[assembly: AssemblyFileVersion("1.4.1.0")]
+[assembly: AssemblyVersion("1.5.0.0")]
+[assembly: AssemblyFileVersion("1.5.0.0")]
 
 internal sealed class HanziCards
 {
@@ -220,13 +220,13 @@ internal sealed class HanziCards
             core.WebMessageReceived += OnWebMessage;
             core.DOMContentLoaded += (s, nav) => core.PostWebMessageAsString(fullScreen ? "fullscreen:on" : "fullscreen:off");
             int lastCard;
-            if (!Int32.TryParse(ReadSetting("LastCard"), out lastCard) || lastCard < 0 || lastCard > 999) lastCard = 0;
+            if (!Int32.TryParse(ReadSetting("LastCard"), out lastCard) || lastCard < 0) lastCard = 0;
             string bridge = @"(() => {
                 const key = 'hanzi-cards.bangla.position';
                 let savedIndex = " + lastCard.ToString(CultureInfo.InvariantCulture) + @";
                 try {
                     const value = window.localStorage.getItem(key);
-                    if (value !== null && /^\d{1,3}$/.test(value)) savedIndex = Number(value);
+                    if (value !== null && /^\d+$/.test(value) && Number.isSafeInteger(Number(value))) savedIndex = Number(value);
                 } catch (_) {}
                 let fullscreen = " + (fullScreen ? "true" : "false") + @";
                 window.chrome.webview.addEventListener('message', e => {
@@ -244,7 +244,7 @@ internal sealed class HanziCards
                 Object.defineProperty(window, 'flashcardHost', { value: Object.freeze({
                     initialIndex: savedIndex,
                     saveIndex(n) {
-                        if (!Number.isInteger(n) || n < 0 || n > 999) return;
+                        if (!Number.isSafeInteger(n) || n < 0) return;
                         try { window.localStorage.setItem(key, String(n)); } catch (_) {}
                         window.chrome.webview.postMessage('card:' + n);
                     },
@@ -277,7 +277,7 @@ internal sealed class HanziCards
         if (message == "minimize") { window.WindowState = WindowState.Minimized; return; }
         if (message == "exit-fullscreen") { if (fullScreen) ToggleFullScreen(); return; }
         int selected;
-        if (message.StartsWith("card:", StringComparison.Ordinal) && Int32.TryParse(message.Substring(5), out selected) && selected >= 0 && selected <= 999)
+        if (message.StartsWith("card:", StringComparison.Ordinal) && Int32.TryParse(message.Substring(5), out selected) && selected >= 0)
             WriteSetting("LastCard", selected.ToString(CultureInfo.InvariantCulture));
     }
 }

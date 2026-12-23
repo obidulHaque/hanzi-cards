@@ -1,6 +1,6 @@
 # Hanzi Cards
 
-A floating Chinese flashcard app for Bengali speakers. Study 1,000 HSK words with pinyin, Bengali meanings, example sentences, and offline Mandarin pronunciation. The app remembers your last card.
+A floating Chinese flashcard app for Bengali speakers. Study 2,000 HSK 1–4 entries with pinyin, Bengali meanings, example sentences, and offline Mandarin pronunciation. The app remembers your last card.
 
 ## Download
 
@@ -17,7 +17,9 @@ Both downloads include the complete deck. The Windows app uses .NET Framework 4.
 
 Click **তালিকা** to browse the deck or filter by HSK level. Press **⌘K** on Mac or **Ctrl+K** on Windows to focus the search. Search by Chinese word, pinyin, Bengali meaning, or card number. Pick a result to jump to that card. Use **←** and **→** to move between cards.
 
-Each word and example sentence has two listening buttons. Press the **speaker (1×)** to hear Mandarin at normal speed, or the **turtle (¾×)** to hear the same voice slowly with its pitch preserved. Click the playing button to stop. All 2,000 clips are included for offline listening. You can hear native Mandarin speakers on 956 headwords. The 1,000 example sentences use Google Translate’s zh-CN Mandarin voice, generated directly from each Chinese sentence. [Recording credits and licenses](web/audio-credits.txt)
+Each word and example sentence has two listening buttons. Press the **speaker (1×)** to hear Mandarin at normal speed, or the **turtle (¾×)** to hear the same voice slowly with its pitch preserved. Click the playing button to stop. All 4,000 clips are included for offline listening. You can hear native Mandarin speakers on 956 headwords. All 1,000 HSK 4 headwords and all 2,000 example sentences use Google Translate’s Mandarin voice. [Recording credits and licenses](web/audio-credits.txt)
+
+Select **তালিকা → HSK 4** to browse cards 1001–2000 from the November 2025 exam syllabus. HSK 4 words, pinyin and examples are adapted from [hsk3-vocabulary by Yujay](https://github.com/itsyujay/hsk3-vocabulary/tree/26d59e1de1471e4f50eb852e2c1aa52a2fa1481f) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). This deck adds Bengali meanings and translations and revises selected examples and readings.
 
 Drag the **bottom-right grip** to resize the floating card, or drag any window edge. Drag the title bar to move it. The app remembers the size, position, and selected card when you close it. The red button closes, yellow minimizes, and green switches between the corner window and full screen.
 

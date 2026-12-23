@@ -6,7 +6,7 @@ Hanzi Cards for Windows 10 and Windows 11
 
 Keep the EXE, web folder, runtimes folder and DLL files together. The app remembers your last card, window size and position for your Windows account.
 
-Select তালিকা to browse or search the 1,000 cards. Click a word to jump to it. Use the arrow buttons or the left/right arrow keys to move one card at a time.
+Select তালিকা to browse or search the 2,000 cards across HSK 1–4. Click a word to jump to it. Use the arrow buttons or the left/right arrow keys to move one card at a time.
 
 Each word and example has a speaker (1×) for normal Mandarin pronunciation and a turtle (¾×) for slower playback. Click the same button again to stop. All audio works offline.
 

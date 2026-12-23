@@ -22,7 +22,7 @@ py -3.12 -m venv build/audio-env
 python tools\generate_google_sentence_audio.py --ids 42
 ```
 
-Omit `--ids 42` to rebuild the entire deck. The word generator accepts `--kind word`; sentence clips are downloaded with `generate_google_sentence_audio.py` from the Chinese sentence text. Add `--skip-existing` to resume an interrupted download. For a changed card, supply its ID and omit `--skip-existing` so its new clips replace the old ones. Adjust `--jobs 2` for the number of local voice instances, or use `--jobs 4` for Google sentence downloads. Downloads are required on the first build. The word generator checks its cached source assets before use.
+Omit `--ids 42` to rebuild all clips covered by that command. The native/MeloTTS generator covers levels 1–3. Pass `--kind word` to rebuild headwords. Sentence clips are downloaded with `generate_google_sentence_audio.py` from the Chinese sentence text. Add `--skip-existing` to resume an interrupted download. For a changed card, supply its ID and omit `--skip-existing` so its new clips replace the old ones. Adjust `--jobs 2` for the number of local voice instances, or use `--jobs 4` for Google sentence downloads. Downloads are required on the first build. The word generator checks its cached source assets before use.
 
 ## Native recordings
 
@@ -37,3 +37,17 @@ Chinese sentence from `web/cards.js` directly to the voice, which avoids errors
 introduced by converting displayed pinyin into phonemes. The response is saved
 as a mono MP3 in `web/audio` by `generate_google_sentence_audio.py`. The script
 uses the Google Translate web TTS endpoint without storing account credentials.
+
+
+## HSK 4 audio
+
+The HSK 4 headwords and examples both use Google Translate’s zh-CN voice. To rebuild them, run the following in a Python environment from the repository root.
+
+```sh
+python -m pip install praat-parselmouth==0.4.7 soundfile==0.14.0
+python tools/generate_google_sentence_audio.py --level 4 --kind both
+```
+
+Use `--kind word` for headwords or `--kind sentence` for examples. The default is sentence. Add `--ids` followed by card numbers to select a smaller batch. Both playback speeds use the same bundled MP3.
+
+For ambiguous isolated characters the generator supplies a homophone with the card’s target reading. The word clip for 着 *zháo* uses the first syllable of Google’s 着火. On the 嗯 *ǹg* card, Praat adjusts the opening syllable to a falling pitch in both clips. The three original Google recordings used for these edits are bundled in `tools/google-recordings/` so replaying the edits uses identical source audio.
